@@ -1,0 +1,34 @@
+{
+  "menus": {
+    "clubShop": "Klubovi",
+
+    "viewAllClubs": "Pogledaj sve klubove",
+    "viewAllTeamwear": "Pogledaj svu Sportsku odjeću",
+    "viewAllEssentials": "Pogledaj sve Sportske dodatke",
+    "viewAllJnrTeamwear": "Pogledaj svu Junior Sportsku odjeću",
+    "viewAllJnrEssentials": "Pogledaj sve JUnior Sportske dodatke",
+
+    "viewSection": "Pogledaj"
+  },
+  "auth": {
+    "hi": "Hej",
+    "createAccount": "Napravi račun",
+    "signIn": "Prijavi se",
+    "myAccount": "Moj račun",
+    "signOut": "Odjavi se"
+  },
+  "common": {
+    "search": "Pretraži",
+    "cart": "Košarica",
+    "close": "Zatvori"
+  },
+  "nav": {
+    "clubShop": "Klubovi",
+    "snrTeamwear": "Sportska odjeća",
+    "snrEssentials": "Sportska oprema",
+    "jnrTeamwear": "Junior sportska odjeća",
+    "jnrEssentials": "Junior sportska oprema",
+    "new": "Novo",
+    "sale": "Sniženo"
+  }
+}

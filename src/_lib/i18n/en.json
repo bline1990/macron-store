@@ -1,0 +1,1463 @@
+{
+  "topbar": {
+    "phone": "+385 00 000 000",
+    "store": "Zagreb Store, Ilica 1"
+  },
+  "auth": {
+    "hi": "Hi",
+    "createAccount": "Create Account",
+    "signIn": "Sign In",
+    "myAccount": "My account",
+    "signOut": "Sign out"
+  },
+  "common": {
+    "search": "Search",
+    "cart": "Cart",
+    "close": "Close",
+    "explore": "Explore",
+    "top": "Top",
+    "backToTop": "Back to top",
+    "shopNewArrivals": "Shop new arrivals",
+    "browseTeamwear": "Browse Teamwear",
+    "browseEssentials": "Browse Essentials"
+  },
+  "nav": {
+    "clubShop": "Club Shop",
+    "snrTeamwear": "Sports Teamwear",
+    "snrEssentials": "Sports Essentials",
+    "new": "New",
+    "sale": "Sale",
+    "customization": "Customization",
+    "camps": "Gran Futbolista"
+  },
+
+  "desc": {
+    "bagsBackpaks": "Durable bags and backpacks for school, training and match days.",
+    "baseLayers": "Warm, breathable base layers for comfort in every season.",
+    "socks": "Match and training socks — comfort and performance every session.",
+    "accessories": "Small add-ons that make a big difference: caps, gloves and extras.",
+    "ball": "Training and match balls for junior sessions and club routines.",
+    "equipment": "Everyday junior essentials and training gear (placeholder — expands with Woo).",
+    "recovery": "Warm layers and comfort pieces for travel, downtime and post-training."
+  },
+
+  "menus": {
+    "viewAllClubs": "View all clubs",
+    "viewAllTeamwear": "View all Teamwear",
+    "viewAllEssentials": "View all Essentials",
+    "viewAllJnrTeamwear": "View all JNR Teamwear",
+    "viewAllJnrEssentials": "View all JNR Essentials",
+    "viewSection": "View"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Official Macron Store",
+      "title": "Gear up for the new season",
+      "desc": "Discover the latest Macron collections, match kits and training essentials. Exclusive B2B pricing available for clubs and organisations.",
+      "ctaNew": "Shop new arrivals",
+      "ctaSale": "View sale",
+      "imgAlt": "Macron Official Store"
+    }
+  },
+  "homeMenuGuide": {
+    "kicker": "A premium way to shop",
+    "title": "Invest in the right gear — and you invest in progress",
+    "desc": "Great equipment isn’t “just clothing”. It’s confidence, comfort and consistency — the things that keep athletes showing up. For kids, it means feeling part of the team. For adults, it means training without compromise. Choose your path below and shop in seconds.",
+    "cta": "Explore",
+    "highlights": [
+      { "t": "Comfort", "d": "Better focus in training" },
+      { "t": "Confidence", "d": "Look & feel like a team" },
+      { "t": "Consistency", "d": "Show up every session" }
+    ],
+    "items": {
+      "clubShop": {
+        "eyebrow": "Club Shop",
+        "title": "Official club collections",
+        "desc": "Personalized kits and fan gear — tailored per club that Macron supports.",
+        "bullets": [
+          "Club-specific products",
+          "Kits & fanwear",
+          "Quick access to club pages"
+        ]
+      },
+      "teamwear": {
+        "eyebrow": "Teamwear",
+        "title": "Senior teamwear by sport",
+        "desc": "Performance kits and match-day sets organized by sport for fast selection.",
+        "bullets": [
+          "Football, basket, volley…",
+          "Match kits & training sets",
+          "Built for athletes"
+        ]
+      },
+      "essentials": {
+        "eyebrow": "Essentials",
+        "title": "Senior essentials & accessories",
+        "desc": "Everything around the kit — base layers, socks, bags and training add-ons.",
+        "bullets": [
+          "Accessories & add-ons",
+          "Training gear",
+          "Everyday essentials"
+        ]
+      },
+      "junior": {
+        "eyebrow": "Gran futbolista",
+        "title": "Gran futbolista camps + Sports clothes",
+        "desc": "Gran futbolista collection, plus Five-day camps in Novigrad and Rovinj for kids aged 7–15.",
+        "bullets": [
+          "Sports Teamwear",
+          "Five-day camps in Novigrad and Rovinj",
+          "Fun activities & competitions"
+        ]
+      }
+    }
+  },
+  "sportsGrid": {
+    "items": [
+      {
+        "title": "Cricket",
+        "subtitle": "Professional Equipment",
+        "image": "/cricket.jpg",
+        "href": "/shop?sport=cricket"
+      },
+      {
+        "title": "Football",
+        "subtitle": "Match & Training Gear",
+        "image": "/football.jpg",
+        "href": "/shop?sport=football"
+      },
+      {
+        "title": "Netball",
+        "subtitle": "Elite Performance",
+        "image": "/netball.jpg",
+        "href": "/shop?sport=netball"
+      },
+      {
+        "title": "Basketball",
+        "subtitle": "Game Ready Apparel",
+        "image": "/basketball.jpg",
+        "href": "/shop?sport=basketball"
+      }
+    ]
+  },
+  "catalogGrid": {
+    "title": "Catalogs 2026",
+    "countLabel": "{count} catalogs",
+    "tagFallback": "Catalog",
+    "open": "Open"
+  },
+  "homeTrustBar": {
+    "delivery": {
+      "title": "Fast delivery",
+      "desc": "2–5 working days"
+    },
+    "returns": {
+      "title": "Easy returns",
+      "desc": "14-day return policy"
+    },
+    "secure": {
+      "title": "Secure checkout",
+      "desc": "SSL & trusted payments"
+    }
+  },
+  "homeFeatured": {
+    "eyebrow": "Featured",
+    "title": "New & best sellers",
+    "cta": "Shop now"
+  },
+  "homeB2B": {
+    "eyebrow": "Clubs & Organizations",
+    "title": "B2B pricing, team orders & tailored offers",
+    "desc": "Fast quoting, club discounts, and support for bulk orders. When Woo/ERP is connected, pricing and availability will be fully synced.",
+    "ctaQuote": "Request a quote",
+    "ctaClub": "Explore club shop",
+    "boxTitle": "What you get",
+    "benefits": [
+      "Club discounts & tier pricing",
+      "Bulk orders & team kits",
+      "Fast support & delivery options",
+      "ERP-ready stock & pricing sync"
+    ],
+    "note": "Final terms, shipping and payments will be confirmed with the client."
+  },
+  "newsletter": {
+    "placeholder": "Email address",
+    "cta": "Subscribe",
+    "success": "Subscribed.",
+    "error": "Please enter a valid email."
+  },
+  "footer": {
+    "brand_alt": "Macron Zagreb",
+
+    "newsletter": {
+      "eyebrow": "Newsletter",
+      "title": "New drops. Club offers. Catalog updates.",
+      "description": "Get product releases, seasonal highlights and club promotions delivered to your inbox.",
+      "consent_prefix": "By subscribing you accept our",
+      "privacy_link": "privacy policy",
+      "placeholder": ""
+    },
+
+    "columns": {
+      "social": "Social",
+      "shop": "Shop",
+      "help": "Help",
+      "legal": "Legal"
+    },
+
+    "social": {
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "instagram_href": "#",
+      "facebook_href": "#"
+    },
+
+    "shop": {
+      "new": "New",
+      "sale": "Sale",
+      "club": "Club Shop",
+      "teamwear": "Teamwear",
+      "essentials": "Essentials",
+      "jnr_teamwear": "Teamwear",
+      "jnr_essentials": "Essentials"
+    },
+
+    "help": {
+      "shipping": "Shipping",
+      "returns": "Returns",
+      "faq": "FAQ",
+      "contact": "Contact"
+    },
+
+    "legal": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms & Conditions",
+      "cookies": "Cookie Policy"
+    },
+
+    "bottom": {
+      "copyright": "Fundus Sport • Macron Official Store",
+      "placeholder": ""
+    }
+  },
+  "teamwear": {
+    "sports": {
+      "football": "Football",
+      "basketball": "Basketball",
+      "volleyball": "Volleyball",
+      "running": "Running"
+    },
+
+    "jump": {
+      "featured": "Featured products",
+      "sports": "Shop by sport",
+      "how": "How it works",
+      "b2b": "B2B orders"
+    },
+
+    "card": {
+      "eyebrow": "Teamwear",
+      "explore": "Explore"
+    },
+
+    "hero": {
+      "eyebrow": "Teamwear",
+      "title_1": "Train harder,",
+      "title_2": "play smarter.",
+      "title_3": "Wear teamwear by sport",
+      "text": "Choose a sport to explore match kits, training sets and performance apparel. Built for clubs, teams and athletes who demand consistency.",
+      "cta_featured": "Featured products",
+      "cta_sports": "Shop by sport",
+      "cta_essentials": "Browse Essentials",
+      "quick_nav": "Quick navigation"
+    },
+
+    "featured": {
+      "eyebrow": "Teamwear picks",
+      "title": "Featured Teamwear products",
+      "desc_prefix": "Live products pulled from Woo category",
+      "desc_category": "teamwear",
+      "desc_suffix": ". (Later: sport filter, ERP stock, tiered pricing.)",
+      "cta_all": "View all Teamwear →",
+      "empty_title_prefix": "No products found in",
+      "empty_title_category": "teamwear",
+      "empty_title_suffix": "category yet.",
+      "empty_help": "In Woo: Products → Categories → make sure products are assigned to the teamwear category."
+    },
+
+    "sportsSection": {
+      "eyebrow": "Shop by sport",
+      "title": "Pick a sport — we’ll take you to the right gear",
+      "text": "This page is designed to reduce friction: sport-first navigation, consistent product structure, and a clear path to kits & essentials.",
+      "count_suffix": "sports (placeholder)"
+    },
+
+    "how": {
+      "eyebrow": "How it works",
+      "title": "Built for teams, not just shopping carts",
+      "text": "The flow is simple: choose sport → pick kit/training → add essentials. Later we’ll enhance with real-time stock, sizes and tiered pricing.",
+      "cta_club": "Go to Club Shop",
+      "cta_new": "Shop new arrivals",
+      "info_1_title": "Sport-first navigation",
+      "info_1_text": "Users start with their sport so they instantly land in the correct product universe.",
+      "info_2_title": "Consistent kits & sets",
+      "info_2_text": "Kits, training sets and layers are structured for fast team ordering (placeholder).",
+      "info_3_title": "Future-ready data",
+      "info_3_text": "Soon: Woo attributes, sizes, and ERP stock sync — without redesigning the UI."
+    },
+
+    "b2b": {
+      "eyebrow": "B2B ordering",
+      "title": "Club accounts unlock faster ordering and tailored pricing",
+      "text": "Registered clubs and organizations can access structured ordering, tailored pricing and a cleaner purchasing flow. Once logged in, your team can browse products faster and place repeat orders with less admin work.",
+      "cta_offer": "Sign in for club pricing",
+      "cta_add": "Shop products",
+
+      "tip_eyebrow": "Pro tip",
+      "tip_title": "Typical team flow:",
+      "tip_1": "Pick sport and kit",
+      "tip_2": "Add warm-up layers",
+      "tip_3": "Add socks / bags / accessories",
+      "tip_4": "Checkout (B2B pricing if logged in)",
+
+      "back_top": "Back to top ↑"
+    },
+
+    "sportsCards": {
+      "football": {
+        "desc": "Match kits, training sets and warm-up layers — built for intensity.",
+        "b1": "Match day kits",
+        "b2": "Training sets",
+        "b3": "Warm-up & outerwear"
+      },
+      "basketball": {
+        "desc": "Performance uniforms and breathable essentials for full-court pace.",
+        "b1": "Game uniforms",
+        "b2": "Practice gear",
+        "b3": "Compression & layers"
+      },
+      "volleyball": {
+        "desc": "Court-ready apparel with freedom of movement and clean identity.",
+        "b1": "Competition kits",
+        "b2": "Training tops",
+        "b3": "Team presentation"
+      },
+      "running": {
+        "desc": "Lightweight training gear, layering and comfort for every session.",
+        "b1": "Lightweight tops",
+        "b2": "Shorts & tights",
+        "b3": "Layering pieces"
+      }
+    }
+  },
+  "commonn": {
+    "explore": "Explore",
+    "quickNav": "Quick navigation",
+    "backToTop": "Back to top ↑",
+    "requestOffer": "Request an offer",
+    "juniorEssentials": "Shop",
+    "categoriesPlaceholder": "categories"
+  },
+  "essentials": {
+    "pill": "Essentials",
+    "jump": {
+      "categories": "Categories",
+      "how": "How it works",
+      "b2b": "B2B ordering"
+    },
+    "hero": {
+      "alt": "Essentials",
+      "eyebrow": "Essentials",
+      "title1": "The details matter",
+      "title2": "Build your kit with essentials.",
+      "desc": "Everything around the kit: bags, socks, base layers and training add-ons. Designed for athletes, teams and clubs — fast to pick, easy to reorder.",
+      "ctaCategories": "Explore categories",
+      "ctaTeamwear": "Browse Teamwear"
+    },
+    "sectionCats": {
+      "eyebrow": "Essentials",
+      "title": "Add essentials in seconds",
+      "desc": "From useful accessories to equipment for everyday training and competition, here you can quickly find products that naturally complement your club and individual sports routine."
+    },
+    "cats": {
+      "bags": {
+        "title": "Bags & Backpacks",
+        "desc": "Travel, training and team bags built for daily use.",
+        "bullets": ["Team bags", "Backpacks", "Travel essentials"]
+      },
+      "baselayers": {
+        "title": "Base Layers",
+        "desc": "Thermal, compression and comfort layers for every season.",
+        "bullets": ["Thermal tops", "Compression", "Layering pieces"]
+      },
+      "socks": {
+        "title": "Socks",
+        "desc": "Match socks, training socks and multi-packs — ready to perform.",
+        "bullets": ["Match socks", "Training packs", "Comfort fit"]
+      },
+      "accessories": {
+        "title": "Accessories",
+        "desc": "Tape, caps, gloves and add-ons — the details that win games.",
+        "bullets": ["Gloves & caps", "Tape & add-ons", "Small essentials"]
+      },
+      "recovery": {
+        "title": "Recovery",
+        "desc": "Warm layers and off-field comfort for travel and downtime.",
+        "bullets": ["Warm layers", "Comfort wear", "Travel-ready"]
+      },
+      "equipment": {
+        "title": "Equipment",
+        "desc": "Training tools and everyday gear (placeholder — expands with Woo).",
+        "bullets": ["Training tools", "Everyday gear", "Team essentials"]
+      }
+    },
+    "how": {
+      "ctaClub": "Go to Club Shop"
+    },
+    "howCards": {
+      "c1": {
+        "title": "For training and matches",
+        "text": "Choose clothes suitable for daily training, traveling and performances."
+      },
+      "c2": {
+        "title": "Macron quality",
+        "text": "Original Macron items with an emphasis on comfort, durability and a professional look."
+      },
+      "c3": {
+        "title": "For clubs and individuals",
+        "text": "Offer for team orders, but also for individual customers who want top quality."
+      }
+    },
+    "how1Cards": {
+      "c1": {
+        "title": "For everyday use",
+        "text": "Choose accessories and sports equipment adapted to daily training, travel and performances."
+      },
+      "c2": {
+        "title": "Macron quality",
+        "text": "Original Macron sports accessories with an emphasis on reliability, functionality and durability."
+      },
+      "c3": {
+        "title": "For clubs and individuals",
+        "text": "Ideal for club orders, but also for athletes who want quality accessories for everyday use."
+      }
+    },
+    "b2b": {
+      "eyebrow": "B2B ordering",
+      "title": "Clubs & organizations get tiered pricing",
+      "desc": "With login enabled, teams will see their pricing automatically and order faster. This reduces admin work and keeps checkout clean. (Placeholder — activates with Supabase profiles + Woo.)"
+    },
+    "check": {
+      "title": "Quick checklist",
+      "subtitle": "Typical add-ons for teams:",
+      "bullets": [
+        "Socks packs for match & training",
+        "Team bags / backpacks",
+        "Base layers for winter training",
+        "Accessories (tape, gloves, caps)"
+      ]
+    }
+  },
+  "commo": {
+    "explore": "Explore",
+    "backToTop": "Back to top ↑",
+    "shopNewArrivals": "Shop new arrivals"
+  },
+  "jnrTeamwear": {
+    "pill": "JNR Teamwear",
+    "card": {
+      "eyebrow": "Sport collection"
+    },
+    "hero": {
+      "alt": "Junior Teamwear",
+      "eyebrow": "JNR Teamwear",
+      "title1": "For young athletes",
+      "title2": "who are building confidence every day.",
+      "desc": "The right kit does more than look good — it helps kids feel part of a team, train with pride, and step onto the field with confidence. Choose a sport and start building their winning routine. (Placeholder — sizes & live stock via Woo later.)",
+      "ctaSports": "Explore junior sports",
+      "ctaEssentials": "Junior Essentials"
+    },
+    "trust": {
+      "c1": {
+        "title": "Built for movement",
+        "text": "Comfort-first pieces that let kids play freely (placeholder)."
+      },
+      "c2": {
+        "title": "Team spirit",
+        "text": "A kit that makes them feel part of something bigger."
+      },
+      "c3": {
+        "title": "Ready for growth",
+        "text": "Sizes & stock become dynamic with Woo + ERP later."
+      }
+    },
+    "sectionSports": {
+      "eyebrow": "Junior collections",
+      "title": "Choose sport. Build the kit.",
+      "desc": "Sport-first browsing makes it easy for parents and coaches: pick the sport, then find the right kit and training pieces.",
+      "ctaSenior": "Senior Teamwear"
+    },
+    "sports": {
+      "football": {
+        "title": "Football",
+        "desc": "Junior match kits, training sets and warm-up gear.",
+        "bullets": ["Match kits", "Training sets", "Warm-ups"]
+      },
+      "basketball": {
+        "title": "Basketball",
+        "desc": "Junior uniforms and court-ready layers built to move.",
+        "bullets": ["Game jerseys", "Shorts & sets", "Warm layers"]
+      },
+      "volleyball": {
+        "title": "Volleyball",
+        "desc": "Light, comfortable kits for confidence on the court.",
+        "bullets": ["Competition kits", "Training tops", "Court essentials"]
+      },
+      "running": {
+        "title": "Running",
+        "desc": "Lightweight junior training gear for everyday progress.",
+        "bullets": ["Breathable layers", "Training tees", "Easy movement"]
+      }
+    },
+    "why": {
+      "eyebrow": "Why it matters",
+      "title": "Investing in kids means investing in discipline.",
+      "desc": "When kids feel prepared, they show up differently — training becomes a habit, confidence grows, and progress is easier to notice. A good kit supports that journey."
+    },
+    "whyCards": {
+      "c1": {
+        "title": "Confidence on day one",
+        "text": "A proper kit helps kids feel like they belong — and that keeps them coming back."
+      },
+      "c2": {
+        "title": "Comfort = focus",
+        "text": "Comfortable pieces reduce distractions so kids can focus on play and learning."
+      },
+      "c3": {
+        "title": "Easy for parents & coaches",
+        "text": "Sport-first navigation saves time when buying for a team or group."
+      }
+    },
+    "bottomCtas": {
+      "ctaEssentials": "Add Junior Essentials",
+      "ctaClub": "Browse Club Shop"
+    }
+  },
+
+  "jnrEssentials": {
+    "pill": "JNR Essentials",
+    "hero": {
+      "alt": "Junior Essentials",
+      "eyebrow": "JNR Essentials",
+      "title1": "The details that build",
+      "title2": "a strong routine.",
+      "desc": "A kid who comes prepared trains with confidence. Essentials are not “extras” — they are the habits: the bag packed on time, the warm layer after training, the socks that feel right, the small add-ons that keep them consistent. (Placeholder — sizes & live stock via Woo later.)",
+      "ctaCats": "Explore categories",
+      "ctaTeamwear": "Junior Teamwear"
+    },
+    "mini": {
+      "c1": {
+        "title": "Prepared kids progress",
+        "text": "Consistency starts with the small things."
+      },
+      "c2": {
+        "title": "Comfort-first choices",
+        "text": "Essentials help kids focus on sport."
+      },
+      "c3": { "title": "Built to last", "text": "Official Macron quality." }
+    },
+    "grid": {
+      "eyebrow": "Junior categories",
+      "title": "Everything around the kit",
+      "desc": "Pick essentials fast and build a complete junior setup — for training days, school days, and match days."
+    },
+    "cats": {
+      "bags": {
+        "title": "Bags & Backpacks",
+        "desc": "From school to training — organized, durable, team-ready.",
+        "bullets": ["Training bags", "Backpacks", "Team storage"]
+      },
+      "baselayers": {
+        "title": "Base Layers",
+        "desc": "Warmth and comfort so kids can focus — not freeze.",
+        "bullets": ["Thermal comfort", "Easy movement", "Layering made simple"]
+      },
+      "socks": {
+        "title": "Socks",
+        "desc": "Match and training socks that keep up with every session.",
+        "bullets": ["Match-ready", "Training packs", "Everyday comfort"]
+      },
+      "accessories": {
+        "title": "Accessories",
+        "desc": "Small things that make a big difference — caps, gloves and add-ons.",
+        "bullets": ["Caps & gloves", "Add-ons", "Daily essentials"]
+      },
+      "extras": {
+        "title": "Training extras",
+        "desc": "Everything around the kit — build the routine, step by step.",
+        "bullets": ["Warm layers", "Add-on gear", "Game-day support"]
+      },
+      "equipment": {
+        "title": "Equipment",
+        "desc": "Junior-friendly essentials that complete the experience (placeholder).",
+        "bullets": ["Training tools", "Essentials", "Team basics"]
+      }
+    },
+    "why": {
+      "eyebrow": "Parents & coaches",
+      "title": "Make training easier — and more consistent.",
+      "desc": "The best investment is the one kids feel every day. Essentials help them show up ready, recover better, and stay excited about sport."
+    },
+    "whyCards": {
+      "c1": {
+        "title": "Routine wins",
+        "text": "Packed bag, correct layers, ready-to-go essentials — less stress, more focus."
+      },
+      "c2": {
+        "title": "Comfort keeps them in",
+        "text": "Comfortable basics help kids stay engaged and confident through the season."
+      },
+      "c3": {
+        "title": "Next step",
+        "text": "Woo filters + ERP stock and sizing will make this section fully dynamic."
+      }
+    },
+    "bottomCtas": {
+      "ctaTeamwear": "Back to Junior Teamwear",
+      "ctaSenior": "Senior Essentials"
+    }
+  },
+  "teamwearMenu": {
+    "totalLook": "Total Look",
+    "football": "Football",
+    "matchdayTraining": "Matchday & Training",
+    "rugby": "Rugby",
+    "basketball": "Basketball",
+    "netball": "Netball",
+    "volleyball": "Volleyball",
+    "cricket": "Cricket",
+    "racketSports": "Racket Sports",
+    "items": {
+      "academyEvo": "Academy Evo",
+      "energy": "Energy",
+      "excellence": "Excellence",
+      "glory": "Glory",
+      "thunder": "Thunder",
+      "victory": "Victory",
+
+      "footballBundles": "Football Bundles",
+      "footballShirts": "Football Shirts",
+      "footballShorts": "Football Shorts",
+      "footballSocks": "Football Socks",
+      "footballs": "Footballs",
+      "goalkeeperGloves": "Goalkeeper Gloves",
+      "goalkeeperShirts": "Goalkeeper Shirts",
+      "goalkeeperTraining": "Goalkeeper Training",
+      "referee": "Referee",
+      "shinpads": "Shinpads",
+
+      "accessories": "Accessories",
+      "bags": "Bags",
+      "baseLayers": "Base Layers",
+      "bundles": "Bundles",
+      "equipment": "Equipment",
+      "hoodies": "Hoodies",
+      "jackets": "Jackets",
+      "poloShirts": "Polo Shirts",
+      "socks": "Socks",
+      "tracksuitBottoms": "Tracksuit Bottoms",
+      "tracksuitJackets": "Tracksuit Jackets",
+      "trainingBottoms": "Training Bottoms",
+      "trainingJerseys": "Training Jerseys",
+      "trainingShorts": "Training Shorts",
+      "trainingTshirts": "Training T-Shirts",
+
+      "rugbyAccessories": "Rugby Accessories",
+      "rugbyBalls": "Rugby Balls",
+      "rugbyBundles": "Rugby Bundles",
+      "rugbyShirts": "Rugby Shirts",
+      "rugbyShorts": "Rugby Shorts",
+      "rugbySocks": "Rugby Socks",
+      "rugbyTraining": "Rugby Training",
+
+      "basketballShorts": "Basketball Shorts",
+      "mensBasketballVestsShirts": "Men’s Basketball Vests & Shirts",
+      "womensBasketballVestsShirts": "Women’s Basketball Vests & Shirts",
+
+      "netballShirts": "Netball Shirts",
+      "netballShorts": "Netball Shorts",
+
+      "mensVolleyballShirts": "Men’s Volleyball Shirts",
+      "mensVolleyballShorts": "Men’s Volleyball Shorts",
+      "womensVolleyballShirts": "Women’s Volleyball Shirts",
+      "womensVolleyballShorts": "Women’s Volleyball Shorts",
+
+      "cricketBundles": "Cricket Bundles",
+      "cricketPullovers": "Cricket Pullovers",
+      "cricketShirts": "Cricket Shirts",
+      "cricketTrousers": "Cricket Trousers",
+
+      "rackets": "Rackets",
+      "racketAccessories": "Accessories",
+      "mensRacketSportsShirts": "Men’s Racket Sports Shirts",
+      "mensRacketSportsShorts": "Men’s Racket Sports Shorts",
+      "womensRacketSportsShirts": "Women’s Racket Sports Shirts",
+      "womensRacketSportsShorts": "Women’s Racket Sports Shorts"
+    }
+  },
+
+  "commoni": {
+    "close": "Close"
+  },
+
+  "navi": {
+    "snrEssentials": "Essentials"
+  },
+
+  "menuse": {
+    "viewSection": "View",
+    "viewAllEssentials": "View all Essentials",
+
+    "essentials": {
+      "sections": {
+        "accessories": "Accessories",
+        "bottoms": "Bottoms",
+        "gymFitness": "Gym & Fitness Essentials",
+        "jackets": "Jackets",
+        "running": "Running Essentials",
+        "socks": "Socks",
+        "tops": "Tops",
+        "winter": "Winter Essentials"
+      },
+      "items": {
+        "accessories": "Accessories",
+        "backpacks": "Backpacks",
+        "footwear": "Footwear",
+        "gymBags": "Gym Bags",
+        "hatsGlovesHeadwear": "Hats, Gloves & Headwear",
+        "travelBags": "Travel Bags",
+        "shorts": "Shorts",
+        "sweatpants": "Sweatpants",
+        "tracksuitBottoms": "Tracksuit Bottoms",
+        "trainingBottoms": "Training Bottoms",
+        "hoodiesMidlayers": "Hoodies & Midlayers",
+        "tshirtsVests": "T-Shirts & Vests",
+        "gilets": "Gilets",
+        "meshFleeceLinedJackets": "Mesh/Fleece Lined Jackets",
+        "paddedJackets": "Padded Jackets",
+        "windbreakers": "Windbreakers",
+        "mensRunning": "Mens Running",
+        "runningSocks": "Running Socks",
+        "womensRunning": "Womens Running",
+        "sportSocks": "Sport Socks",
+        "trainerSocks": "Trainer Socks",
+        "hoodies": "Hoodies",
+        "midlayers": "Midlayers",
+        "poloShirts": "Polo Shirts",
+        "tshirts": "T-Shirts",
+        "tracksuitJackets": "Tracksuit Jackets",
+        "baseLayers": "Base Layers",
+        "winterJackets": "Winter Jackets"
+      }
+    }
+  },
+
+  "navig": {
+    "jnrTeamwear": "JNR Teamwear"
+  },
+  "menuseJnrTeamwear": {
+    "viewSection": "View",
+    "viewAllJnrTeamwear": "View all JNR Teamwear",
+    "sections": {
+      "totalLook": "Total Look",
+      "football": "Football",
+      "matchdayTraining": "Matchday & Training",
+      "rugby": "Rugby",
+      "basketball": "Basketball",
+      "netball": "Netball",
+      "volleyball": "Volleyball",
+      "cricket": "Cricket",
+      "racketSports": "Racket Sports"
+    },
+    "items": {
+      "academyEvo": "Academy Evo",
+      "energy": "Energy",
+      "excellence": "Excellence",
+      "glory": "Glory",
+      "thunder": "Thunder",
+      "victory": "Victory",
+
+      "footballBundles": "Football Bundles",
+      "footballShirts": "Football Shirts",
+      "referee": "Referee",
+      "footballShorts": "Football Shorts",
+      "footballSocks": "Football Socks",
+      "footballs": "Footballs",
+      "goalkeeperGloves": "Goalkeeper Gloves",
+      "goalkeeperShirts": "Goalkeeper Shirts",
+      "goalkeeperTraining": "Goalkeeper Training",
+      "shinpads": "Shinpads",
+
+      "accessories": "Accessories",
+      "bags": "Bags",
+      "baseLayers": "Base Layers",
+      "bundles": "Bundles",
+      "equipment": "Equipment",
+      "hoodies": "Hoodies",
+      "jackets": "Jackets",
+      "poloShirts": "Polo Shirts",
+      "socks": "Socks",
+      "tracksuitBottoms": "Tracksuit Bottoms",
+      "tracksuitJackets": "Tracksuit Jackets",
+      "trainingBottoms": "Training Bottoms",
+      "trainingJerseys": "Training Jerseys",
+      "trainingShorts": "Training Shorts",
+      "trainingTshirts": "Training T-Shirts",
+
+      "rugbyAccessories": "Rugby Accessories",
+      "rugbyBalls": "Rugby Balls",
+      "rugbyBundles": "Rugby Bundles",
+      "rugbyShirts": "Rugby Shirts",
+      "rugbyShorts": "Rugby Shorts",
+      "rugbySocks": "Rugby Socks",
+      "rugbyTraining": "Rugby Training",
+
+      "basketballShorts": "Basketball Shorts",
+      "mensBasketballVestsShirts": "Mens Basketball Vests & Shirts",
+      "womensBasketballVestsShirts": "Womens Basketball Vests & Shirts",
+
+      "netballShirts": "Netball Shirts",
+      "netballShorts": "Netball Shorts",
+
+      "mensVolleyballShirts": "Mens Volleyball Shirts",
+      "mensVolleyballShorts": "Mens Volleyball Shorts",
+      "womensVolleyballShirts": "Womens Volleyball Shirts",
+      "womensVolleyballShorts": "Womens Volleyball Shorts",
+
+      "cricketBundles": "Cricket Bundles",
+      "cricketPullovers": "Cricket Pullovers",
+      "cricketShirts": "Cricket Shirts",
+      "cricketTrousers": "Cricket Trousers",
+
+      "mensRacketSportsShirts": "Mens Racket Sports Shirts",
+      "mensRacketSportsShorts": "Mens Racket Sports Shorts",
+      "womensRacketSportsShirts": "Womens Racket Sports Shirts",
+      "womensRacketSportsShorts": "Womens Racket Sports Shorts"
+    }
+  },
+  "jnrTeamwearPage": {
+    "heroTitle1": "For young athletes",
+    "heroTitle2": "who are building confidence every day.",
+    "heroDesc": "Choose a sport and start building their winning routine.",
+    "ctaExplore": "Explore junior sports",
+    "ctaEssentials": "Junior Essentials",
+    "sectionEyebrow": "Junior collections",
+    "sectionTitle": "Choose sport. Build the kit.",
+    "sectionDesc": "Sport-first browsing makes it easy for parents and coaches.",
+    "ctaSenior": "Senior Teamwear",
+    "ctaNewArrivals": "Shop new arrivals",
+    "whyEyebrow": "Why it matters",
+    "whyTitle": "Investing in kids means investing in discipline.",
+    "whyDesc": "A good kit supports that journey.",
+    "backToTop": "Back to top",
+    "info1Title": "Confidence on day one",
+    "info1Text": "A proper kit helps kids feel like they belong.",
+    "info2Title": "Comfort = focus",
+    "info2Text": "Comfortable pieces reduce distractions.",
+    "info3Title": "Easy for parents & coaches",
+    "info3Text": "Sport-first navigation saves time.",
+    "ctaAddEssentials": "Add Junior Essentials",
+    "ctaClubShop": "Browse Club Shop",
+    "sportCollection": "Sport collection",
+    "explore": "Explore",
+    "sports": {
+      "footballDesc": "Junior match kits, training sets and warm-up gear.",
+      "basketballDesc": "Junior uniforms and court-ready layers built to move.",
+      "volleyballDesc": "Light, comfortable kits for confidence on the court.",
+      "runningDesc": "Lightweight junior training gear for everyday progress.",
+      "bullets": {
+        "matchKits": "Match kits",
+        "trainingSets": "Training sets",
+        "warmUps": "Warm-ups",
+        "gameJerseys": "Game jerseys",
+        "shortsSets": "Shorts & sets",
+        "warmLayers": "Warm layers",
+        "competitionKits": "Competition kits",
+        "trainingTops": "Training tops",
+        "courtEssentials": "Court essentials",
+        "breathableLayers": "Breathable layers",
+        "trainingTees": "Training tees",
+        "easyMovement": "Easy movement"
+      }
+    }
+  },
+
+  "naviga": {
+    "jnrEssentials": "JNR Essentials"
+  },
+  "menuseJnrEssentials": {
+    "viewSection": "View",
+    "viewAllJnrEssentials": "View all JNR Essentials",
+    "sections": {
+      "accessories": "Accessories",
+      "bottoms": "Bottoms",
+      "gymFitness": "Gym & Fitness Essentials",
+      "jackets": "Jackets",
+      "running": "Running Essentials",
+      "socks": "Socks",
+      "tops": "Tops",
+      "winter": "Winter Essentials"
+    },
+    "items": {
+      "accessories": "Accessories",
+      "backpacks": "Backpacks",
+      "footwear": "Footwear",
+      "gymBags": "Gym Bags",
+      "hatsGlovesHeadwear": "Hats, Gloves & Headwear",
+      "travelBags": "Travel Bags",
+      "shorts": "Shorts",
+      "sweatpants": "Sweatpants",
+      "tracksuitBottoms": "Tracksuit Bottoms",
+      "trainingBottoms": "Training Bottoms",
+      "hoodiesMidlayers": "Hoodies & Midlayers",
+      "tshirtsVests": "T-Shirts & Vests",
+      "gilets": "Gilets",
+      "meshFleeceLinedJackets": "Mesh/Fleece Lined Jackets",
+      "paddedJackets": "Padded Jackets",
+      "windbreakers": "Windbreakers",
+      "mensRunning": "Mens Running",
+      "runningSocks": "Running Socks",
+      "womensRunning": "Womens Running",
+      "sportSocks": "Sport Socks",
+      "trainerSocks": "Trainer Socks",
+      "hoodies": "Hoodies",
+      "midlayers": "Midlayers",
+      "poloShirts": "Polo Shirts",
+      "tshirts": "T-Shirts",
+      "tracksuitJackets": "Tracksuit Jackets",
+      "baseLayers": "Base Layers",
+      "winterJackets": "Winter Jackets"
+    }
+  },
+
+  "navigac": {
+    "clubShop": "Club Shop"
+  },
+  "menusClubShop": {
+    "viewAllClubs": "View all clubs"
+  },
+  "clubShop": {
+    "meta": {
+      "title": "Club Shop"
+    },
+    "hero": {
+      "kicker": "Club shop",
+      "title": "Built for champions.",
+      "subtitle": "Find your club. Wear the identity.",
+      "desc": "Official club collections — curated kits, training gear and fanwear. Navigate A–Ž and reach your club in seconds. (Placeholder data — Woo comes next.)",
+      "ctaBrowse": "Browse clubs",
+      "jumpToLetter": "Jump to letter"
+    },
+    "features": {
+      "one": {
+        "title": "Built for winners",
+        "desc": "Every collection is curated for performance, identity and club pride."
+      },
+      "two": {
+        "title": "B2B ready",
+        "desc": "Clubs get tiered pricing and tailored offers after login (placeholder)."
+      },
+      "three": {
+        "title": "Find your club fast",
+        "desc": "A–Ž navigation + clean sections. Two clicks to the right kit."
+      }
+    },
+    "directory": {
+      "kicker": "A–Ž directory",
+      "title": "Choose your club and start shopping",
+      "desc": "Clubs are listed alphabetically for instant navigation. Each club page will later be powered by Woo categories + ERP stock and pricing.",
+      "countSuffix": "clubs (placeholder)",
+      "clubsLabel": "Clubs",
+      "clubWord": "club"
+    },
+    "card": {
+      "kicker": "Club collection",
+      "desc": "Match kits, training gear and fanwear — curated for this club."
+    },
+    "cta": {
+      "one": {
+        "title": "For clubs & organizations",
+        "desc": "Request B2B pricing and tailored offers (placeholder) — built for volume ordering."
+      },
+      "two": {
+        "title": "Authentic Macron gear",
+        "desc": "Official collections. Consistent sizing, premium materials, performance-first design."
+      },
+      "three": {
+        "title": "Fast navigation",
+        "desc": "A–Ž jump + clean sections. Built to get users to the right kit without friction."
+      }
+    }
+  },
+  "checkout": {
+    "title": "Checkout"
+  },
+  "orderConfirmed": {
+    "kicker": "Order confirmed",
+    "title": "Thank you!",
+    "orderId": "Order ID:",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "total": "Total",
+    "note": "Totals are server-confirmed.",
+    "goAccount": "Go to My Account",
+    "continueShopping": "Continue shopping"
+  },
+  "pages": {
+    "clubShopClub": {
+      "back": "Back to Club Shop",
+      "badge": "Club collection",
+      "headingLead": "Official products for this club — curated kits, training gear and fanwear.",
+      "headingNote": "(Placeholder data — Woo/ERP next.)",
+      "ctaShop": "Shop collection",
+      "ctaSale": "View sale",
+      "tileExplore": "Explore",
+      "tiles": {
+        "matchKits": {
+          "title": "Match kits",
+          "desc": "Home / Away / Third (placeholder)"
+        },
+        "training": {
+          "title": "Training",
+          "desc": "Warm-up & training sets (placeholder)"
+        },
+        "fanwear": {
+          "title": "Fanwear",
+          "desc": "Supporter gear (placeholder)"
+        },
+        "accessories": {
+          "title": "Accessories",
+          "desc": "Bags, socks, extras (placeholder)"
+        }
+      },
+      "info": {
+        "assortment": {
+          "title": "Club-specific assortment",
+          "text": "Products will be filtered per club via Woo categories/tags."
+        },
+        "b2b": {
+          "title": "B2B pricing",
+          "text": "Discount tiers per club account (profiles.discount_rate)."
+        },
+        "stock": {
+          "title": "Stock sync",
+          "text": "ERP stock and sizes will update automatically."
+        }
+      }
+    }
+  },
+  "cart": {
+    "page": {
+      "title": "Cart",
+      "subtitle": "Review items before checkout"
+    },
+    "loading": "Loading cart...",
+    "empty": {
+      "title": "Your cart is empty.",
+      "subtitle": "Browse products and add your first item.",
+      "cta": "Continue shopping"
+    },
+    "items": {
+      "title": "Items",
+      "clear": "Clear cart"
+    },
+    "summary": {
+      "title": "Summary",
+      "subtotal": "Subtotal",
+      "delivery": "Delivery",
+      "delivery_note": "Calculated at checkout",
+      "discount": "Discount",
+      "discount_note": "Applied after login",
+      "total": "Total",
+      "cta_checkout": "Proceed to checkout",
+      "cta_continue": "Continue shopping",
+      "note_secure": "Secure checkout (placeholder)",
+      "note_returns": "Returns policy placeholder"
+    }
+  },
+  "item": {
+    "size": "Size",
+    "unit_price": "Unit price",
+    "remove": "Remove"
+  },
+  "a11y": {
+    "dec_qty": "Decrease quantity",
+    "inc_qty": "Increase quantity",
+    "qty_select": "Quantity select"
+  },
+  "catalogs": {
+    "title1": "Football 2026",
+    "title2": "Rugby 2026",
+    "title3": "Sport 2026"
+  },
+
+  "customizations": {
+    "kicker": "Customization",
+    "title": "Customize your kit",
+    "desc": "Add names, numbers and personal details to match kits and training sets.",
+    "stepsTitle": "How it works",
+    "steps": {
+      "1": "Choose your product.",
+      "2": "Select size and quantity.",
+      "3": "Enter name + number (optional).",
+      "4": "Checkout and confirm."
+    },
+    "note": "Note: Custom items may have longer delivery time.",
+    "examplesTitle": "Examples",
+    "ctaShop": "Shop products",
+    "ctaClubs": "Browse clubs"
+  },
+  "camps": {
+    "kicker": "Camps",
+    "title": "Gran Futbolista Camps",
+    "desc": "A premium football experience for kids — structured training, confidence building and real progress.",
+    "ctaApply": "Apply now",
+    "ctaShop": "Shop camp collection",
+    "video": { "kicker": "Video", "title": "See the camp in action" },
+    "benefits": {
+      "kicker": "Why it works",
+      "title": "Real development, real results",
+      "1": "Structured daily training with clear goals.",
+      "2": "Technique + confidence + teamwork.",
+      "3": "Fun environment with discipline and progress.",
+      "4": "Great for all skill levels (groups)."
+    },
+    "apply": {
+      "kicker": "Application",
+      "title": "Sign up your child",
+      "desc": "Fill out the form and we’ll confirm availability and details."
+    },
+    "payment": {
+      "kicker": "Payment",
+      "title": "Secure your spot",
+      "desc": "Use the payment link to reserve a place (placeholder).",
+      "cta": "Open payment link"
+    },
+    "offer": {
+      "kicker": "Offer",
+      "desc": "Camp collection: polo shirts, tracksuits and hoodies.",
+      "cta": "View camp products"
+    }
+  },
+
+  "granFutbolista": {
+    "kicker": "GRAN FUTBOLISTA",
+    "hero": {
+      "title": "Gran Futbolista Camps",
+      "subtitle": "Five-day camps in Novigrad and Rovinj for kids aged 7–15",
+      "intro": "On this page you can register children for the camp and buy Gran Futbolista products in our shop.",
+      "ctaCamp": "Register a child",
+      "ctaShop": "Shop equipment",
+      "facts": {
+        "dates": "Dates",
+        "location": "Location",
+        "age": "Age",
+        "price": "Price"
+      }
+    },
+
+    "products": {
+      "kicker": "Equipment & products",
+      "title": "Buy Gran Futbolista items in our shop",
+      "text": "Click a product to open the Shop with a pre-applied filter — we’ll expand the offer soon.",
+      "openShop": "Open Shop →",
+      "learnMore": "Learn more",
+      "allInShop": "All in shop",
+      "items": [
+        {
+          "title": "T-shirts (Gran Futbolista)",
+          "desc": "Premium t-shirts for camp, training and travel. Comfortable, stylish and durable.",
+          "badge": "Shop"
+        },
+        {
+          "title": "Polo shirts (Gran Futbolista)",
+          "desc": "Quality polo for camp and leisure time — ideal for evening activities.",
+          "badge": "Shop"
+        },
+        {
+          "title": "Tracksuits",
+          "desc": "Coming soon — we’ll expand the range shortly. Follow the shop for updates.",
+          "badge": "Coming soon"
+        }
+      ]
+    },
+
+    "video": {
+      "kicker": "Video",
+      "title": "See the atmosphere and training approach",
+      "text": "The camps are designed as an intensive but fun program — kids train, compete, improve their technique and go home with clear progress.",
+      "fallback": "Your browser does not support video."
+    },
+
+    "features": [
+      {
+        "k": "1",
+        "t": "Top-quality training",
+        "d": "Professional methods focused on technical development and tactical awareness."
+      },
+      {
+        "k": "2",
+        "t": "Ball mastery",
+        "d": "Specialised drills: control, dribbling, passing and shooting."
+      },
+      {
+        "k": "3",
+        "t": "Fun activities & competitions",
+        "d": "Games and mini-tournaments to build teamwork and competitive spirit."
+      },
+      {
+        "k": "4",
+        "t": "Technology & elite coaches",
+        "d": "Modern approach guided by professional coaches."
+      }
+    ],
+
+    "details": {
+      "kicker": "Camp details",
+      "title": "Everything you need to know",
+      "cards": {
+        "dates": "Dates",
+        "location": "Location",
+        "ageGroups": "Age groups",
+        "dailySchedule": "Daily schedule"
+      },
+      "ageGroupsText": "7–15 (grouped by age and ability)",
+      "dailyScheduleText": "{hours} (full-day activities)",
+      "includedKicker": "What’s included",
+      "priceLabel": "Price:",
+      "ctaApply": "Apply now"
+    },
+
+    "included": [
+      "Professional training by top coaches",
+      "Training shirt, shorts, water bottle and shoe bag",
+      "Lunch and refreshments during the day",
+      "Access to professional football facilities",
+      "Beach fun",
+      "Certificate of completion"
+    ],
+
+    "schedule": {
+      "kicker": "Daily schedule",
+      "items": [
+        {
+          "t": "Morning session",
+          "time": "8:00 – 12:00",
+          "d": "Technical training based on world-class models used by professional players."
+        },
+        {
+          "t": "Lunch break",
+          "time": "12:00 – 13:00",
+          "d": "Nutritious meal and rest period."
+        },
+        {
+          "t": "Light activities after lunch",
+          "time": "13:00 – 16:00",
+          "d": "Outdoor games, individual training, swimming, fun games and eSports."
+        },
+        {
+          "t": "Afternoon session",
+          "time": "16:00 – 18:00",
+          "d": "Mini-tournaments, tests and technique development using new training technology."
+        }
+      ]
+    },
+
+    "sidebar": {
+      "kicker": "Contact",
+      "phone": "Phone",
+      "email": "Email",
+      "web": "Web",
+      "equipmentKicker": "Camp equipment",
+      "ctaShop": "Shop equipment",
+      "ctaSignup": "Camp registration"
+    },
+
+    "equipment": [
+      "Training shirt",
+      "Training shorts",
+      "Water bottle",
+      "Shoe bag"
+    ],
+
+    "signup": {
+      "id": "prijava",
+      "kicker": "SIGN UP NOW",
+      "title": "Secure your child’s spot at the Gran Futbolista camp",
+      "text": "Places are limited. After submitting the form, you’ll receive payment instructions and additional details."
+    }
+  },
+
+  "customization": {
+    "hero": {
+      "kicker": "CUSTOMISATION",
+      "title": "Personalise your kit.",
+      "subtitle": "Names, numbers, badges and sponsor logos — done professionally with premium finish.",
+      "ctaShop": "Go to Shop",
+      "ctaQuote": "Request a quote",
+      "imageAlt": "Customization"
+    },
+    "sections": {
+      "embroidery": "Embroidery",
+      "vinyl": "Vinyl printing",
+      "dtf": "Direct to Film (DTF)",
+      "quickCompare": "Quick comparison",
+      "files": "File requirements",
+      "placements": "Popular placements",
+      "faq": "FAQ"
+    },
+    "intro": {
+      "kicker": "About our customisation methods",
+      "title": "Quick comparison",
+      "text": "We offer multiple customisation options depending on garment type, logo complexity and budget. Below you’ll find the most common methods with pros/cons and file requirements."
+    },
+    "compare": {
+      "criteriaLabel": "Criteria",
+      "rows": [
+        {
+          "k": "Best for",
+          "a": "Badges & small logos",
+          "b": "Names/numbers/sponsors",
+          "c": "Complex multi-colour"
+        },
+        {
+          "k": "Look",
+          "a": "Premium stitched",
+          "b": "Bold & clean",
+          "c": "Print-like premium"
+        },
+        {
+          "k": "Durability",
+          "a": "Excellent",
+          "b": "Good (care needed)",
+          "c": "Very good"
+        },
+        {
+          "k": "Gradients",
+          "a": "Not ideal",
+          "b": "OK (full colour)",
+          "c": "Great"
+        },
+        {
+          "k": "File type",
+          "a": ".DST from your file",
+          "b": "Vector recommended",
+          "c": "Vector or hi-res image"
+        }
+      ]
+    },
+    "placements": [
+      "Left chest (badge/logo)",
+      "Right chest (sponsor / logo)",
+      "Sleeve (sponsor / initials)",
+      "Back (name + number)",
+      "Trouser leg (small logo/initials)"
+    ],
+    "files": {
+      "text": "Best results come from vector files (AI/PDF/EPS). If you don’t have vector, send the cleanest high-resolution PNG/JPG.",
+      "vectorTitle": "Vector",
+      "vectorValue": "AI • PDF • EPS",
+      "imageTitle": "Image",
+      "imageValue": "PNG • JPG (hi-res)"
+    },
+    "methodSubtitles": {
+      "embroidery": "Premium stitched",
+      "vinyl": "Bold & clean",
+      "dtf": "Complex multi-colour"
+    },
+    "methods": {
+      "pricingTitle": "Pricing & setup",
+      "prosTitle": "Pros",
+      "consTitle": "Cons",
+      "embroidery": {
+        "p1": "Embroidery is the process of stitching a badge or logo into a garment using a computerized embroidery machine. It delivers a premium, long-lasting finish and is ideal for club badges and small logos on chest, sleeves, or trouser legs.",
+        "p2": "To produce an embroidered badge, we convert your file into a .DST format (digitisation). A one-off setup fee applies. After that, each embroidered badge has a standard unit price (can vary by size/quantity).",
+        "price": "Digitisation setup: one-off fee • Badge application: unit price varies by size/quantity",
+        "files": "Preferred: vector or high-resolution logo (AI/PDF/EPS/PNG).",
+        "pros": [
+          "Long-lasting: holds up to frequent wear and washing",
+          "Premium look: often the best finish for badges and small logos",
+          "Works on many products: fleeces, caps, thicker fabrics"
+        ],
+        "cons": [
+          "Can be more expensive than printing for large logos",
+          "Fine details / gradients can be lost",
+          "Small text can become hard to read"
+        ]
+      },
+      "vinyl": {
+        "p1": "Vinyl printing is cutting and weeding vinyl, then heat-pressing it onto the garment. It gives a clear, vibrant finish — perfect for names, numbers, initials, text and sponsor logos.",
+        "p2": "For vinyl printing, a vector file is recommended (AI/PDF/EPS). If you don’t have it, we can redraw your logo based on the clearest version you have.",
+        "price": "Setup: may apply if logo redraw is required • Printing: cost-effective for names/numbers and sponsors",
+        "files": "Best: AI/PDF/EPS (vector). High-res PNG works for full colour.",
+        "pros": [
+          "Perfect for names & numbers",
+          "Clear/vibrant finish",
+          "Cost-effective"
+        ],
+        "cons": [
+          "Durability: may crack/peel after many washes if not cared for",
+          "Small details can be challenging in one-colour vinyl"
+        ]
+      },
+      "dtf": {
+        "p1": "DTF printing prints your design onto film, then applies it via heat press. It’s a great option for larger complex designs and multi-colour logos while still keeping a premium look.",
+        "p2": "We can print most file types. The print will look exactly like the file: if the image is pixelated, the result will be pixelated. Vector is best, but high-resolution PNG/JPG also works well.",
+        "price": "Variable cost depending on size and garment colour • Best for complex multi-colour designs",
+        "files": "Best: vector (AI/PDF/EPS). Also OK: high-res PNG/JPG.",
+        "pros": [
+          "High quality finish suitable for complex designs",
+          "Great for large multi-colour logos",
+          "Doesn’t require vector (but helps)"
+        ],
+        "cons": [
+          "Cost varies depending on size and garment colour",
+          "Placement options can be limited on some garments"
+        ]
+      }
+    },
+    "galleryTitle": "Gallery / Mockups",
+    "faqBlock": {
+      "title": "Short & clear",
+      "text": "If you’re unsure — send the logo and placement (chest, sleeve, back). We’ll recommend the best method."
+    },
+    "faq": [
+      {
+        "q": "Do I need a vector file?",
+        "a": "For vinyl, vector is best. For DTF, high-resolution PNG/JPG is usually fine. For embroidery, we digitise your logo into .DST."
+      },
+      {
+        "q": "Will I see a preview before production?",
+        "a": "Yes. For newly set up logos we provide a visual mock-up (or embroidery run-off) for sign-off before we produce."
+      },
+      {
+        "q": "How do I care for printed/embroidered items?",
+        "a": "Wash inside-out at lower temperatures, avoid aggressive tumble drying, and do not iron directly on prints."
+      }
+    ],
+    "quoteBlock": {
+      "kicker": "Request a quote",
+      "title": "Ready to customise?",
+      "text": "Send us your logo and instructions (placements, sizes, quantities). We’ll confirm the best method and send a mock-up for approval."
+    },
+    "whatToSend": {
+      "title": "What to send?",
+      "items": [
+        "Logo (AI/PDF/EPS or hi-res PNG/JPG)",
+        "Placement (chest/sleeve/back) + size",
+        "Quantity and deadline",
+        "Garment colour + print/embroidery colour"
+      ]
+    }
+  }
+}

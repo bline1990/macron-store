@@ -1,0 +1,1436 @@
+{
+  "menus": {
+    "clubShop": "Klubovi",
+    "viewSection": "Pogledaj",
+    "viewAllClubs": "Pogledaj sve klubove",
+    "viewAllTeamwear": "Pogledaj svu Sportsku odjeću",
+    "viewAllEssentials": "Pogledaj sve Sportske dodatke",
+    "viewAllJnrTeamwear": "Pogledaj svu Junior Sportsku odjeću",
+    "viewAllJnrEssentials": "Pogledaj sve JUnior Sportske dodatke"
+  },
+  "auth": {
+    "hi": "Hej",
+    "createAccount": "Napravi račun",
+    "signIn": "Prijavi se",
+    "myAccount": "Moj račun",
+    "signOut": "Odjavi se"
+  },
+  "common": {
+    "search": "Pretraži",
+    "cart": "Košarica",
+    "close": "Zatvori",
+    "explore": "Pogledaj",
+    "top": "Vrh",
+    "backToTop": "Nazad na vrh",
+    "shopNewArrivals": "Nova kolekcija",
+    "browseTeamwear": "Pregledaj Teamwear",
+    "browseEssentials": "Pregledaj Essentials"
+  },
+  "nav": {
+    "clubShop": "Klubovi",
+    "snrTeamwear": "Sportska odjeća",
+    "snrEssentials": "Sportska oprema",
+    "new": "Novo",
+    "sale": "Sniženo"
+  },
+  "desc": {
+    "bagsBackpaks": "Izdržljive torbe i ruksaci za školu, trening i utakmicu.",
+    "baseLayers": "Topli i prozračni slojevi za udobnost kroz cijelu sezonu.",
+    "socks": "Utakmične i trening čarape — udobnost i performans svaki trening.",
+    "accessories": "Sitnice koje rade razliku: kape, rukavice i dodatna oprema.",
+    "ball": "Lopte za trening i utakmice — spremno za juniorske rutine.",
+    "equipment": "Osnovna junior oprema i trening dodaci (placeholder — širi se s Woo).",
+    "recovery": "Topli slojevi i udobni komadi za put, odmor i nakon treninga."
+  },
+
+  "home": {
+    "hero": {
+      "eyebrow": "Službena Macron trgovina",
+      "title": "Opremi se za novu sezonu",
+      "desc": "Otkrij najnovije Macron kolekcije, natjecateljske garniture i trening opremu. Ekskluzivne B2B cijene dostupne su klubovima i organizacijama.",
+      "ctaNew": "Kupuj novitete",
+      "ctaSale": "Pogledaj sniženja",
+      "imgAlt": "Službena Macron trgovina"
+    }
+  },
+  "homeMenuGuide": {
+    "kicker": "Premium način kupnje",
+    "title": "Uloži u pravu opremu — uloži u napredak",
+    "desc": "Dobra oprema nije “samo odjeća”. To su samopouzdanje, udobnost i kontinuitet — stvari koje drže sportaše u ritmu. Djeci znači osjećaj pripadnosti ekipi, a odraslima trening bez kompromisa. Odaberi smjer ispod i kupuj u par sekundi.",
+    "cta": "Istraži",
+    "highlights": [
+      { "t": "Udobnost", "d": "Bolji fokus na treningu" },
+      { "t": "Samopouzdanje", "d": "Izgledaj i osjećaj se kao ekipa" },
+      { "t": "Kontinuitet", "d": "Dolaziš na svaki trening" }
+    ],
+    "items": {
+      "clubShop": {
+        "eyebrow": "Club Shop",
+        "title": "Službene klupske kolekcije",
+        "desc": "Personalizirani dresovi i navijačka oprema — prilagođeno svakom klubu koji Macron podržava.",
+        "bullets": [
+          "Proizvodi po klubu",
+          "Dresovi i navijački dodaci",
+          "Brz ulaz na klupske stranice"
+        ]
+      },
+      "teamwear": {
+        "eyebrow": "Sportska odjeća",
+        "title": "Sportska odjeća po sportu",
+        "desc": "Performance kolekcije, dresovi i setovi za utakmicu — organizirano po sportu za brži odabir.",
+        "bullets": [
+          "Nogomet, košarka, odbojka…",
+          "Dresovi i trening setovi",
+          "Za sportaše"
+        ]
+      },
+      "essentials": {
+        "eyebrow": "Sportska oprema",
+        "title": "Sportska oprema",
+        "desc": "Sve oko dresa — sportska oprema, čarape, torbe i dodaci za trening.",
+        "bullets": [
+          "Dodaci i oprema",
+          "Trening oprema",
+          "Svaki dan sportski dodaci"
+        ]
+      },
+      "junior": {
+        "eyebrow": "Gran Futbolista",
+        "title": "Gran Futbolista kampovi + sportska odjeća",
+        "desc": "Gran futbolista kolekcije, plus Petodnevni kampovi u Novigradu i Rovinju za djecu 7–15 godina.",
+        "bullets": [
+          "Sportska odjeća",
+          "Petodnevni kampovi u Novigradu i Rovinju",
+          "Zabavne aktivnosti i natjecanja"
+        ]
+      }
+    }
+  },
+  "sportsGrid": {
+    "items": [
+      {
+        "title": "Kriket",
+        "subtitle": "Profesionalna oprema",
+        "image": "/cricket.jpg",
+        "href": "/shop?sport=cricket"
+      },
+      {
+        "title": "Nogomet",
+        "subtitle": "Oprema za utakmice i trening",
+        "image": "/football.jpg",
+        "href": "/shop?sport=football"
+      },
+      {
+        "title": "Netball",
+        "subtitle": "Vrhunske performanse",
+        "image": "/netball.jpg",
+        "href": "/shop?sport=netball"
+      },
+      {
+        "title": "Košarka",
+        "subtitle": "Spremno za igru",
+        "image": "/basketball.jpg",
+        "href": "/shop?sport=basketball"
+      }
+    ]
+  },
+  "catalogGrid": {
+    "title": "Katalozi 2026",
+    "countLabel": "{count} kataloga",
+    "tagFallback": "Katalog",
+    "open": "Otvori"
+  },
+  "homeTrustBar": {
+    "delivery": {
+      "title": "Brza dostava",
+      "desc": "2–5 radnih dana"
+    },
+    "returns": {
+      "title": "Jednostavan povrat",
+      "desc": "Povrat u roku 14 dana"
+    },
+    "secure": {
+      "title": "Sigurna naplata",
+      "desc": "SSL i pouzdana plaćanja"
+    }
+  },
+  "homeFeatured": {
+    "eyebrow": "Izdvojeno",
+    "title": "Novo i najprodavanije",
+    "cta": "Kupuj sada"
+  },
+  "homeB2B": {
+    "eyebrow": "Klubovi i organizacije",
+    "title": "B2B cijene, timske narudžbe i prilagođene ponude",
+    "desc": "Brza izrada ponuda, klupski popusti i podrška za veće narudžbe. Nakon povezivanja Woo/ERP sustava, cijene i dostupnost bit će potpuno sinkronizirani.",
+    "ctaQuote": "Zatraži ponudu",
+    "ctaClub": "Istraži Club Shop",
+    "boxTitle": "Što dobivate",
+    "benefits": [
+      "Klupski popusti i višerazinske cijene",
+      "Timske i grupne narudžbe",
+      "Brza podrška i isporuka",
+      "ERP spremna sinkronizacija zaliha i cijena"
+    ],
+    "note": "Konačni uvjeti, dostava i plaćanja potvrđuju se s klijentom."
+  },
+  "newsletter": {
+    "placeholder": "Email adresa",
+    "cta": "Pretplati se",
+    "success": "Pretplata je uspješna.",
+    "error": "Unesi ispravnu email adresu."
+  },
+  "footer": {
+    "brand_alt": "Macron Zagreb",
+
+    "newsletter": {
+      "eyebrow": "Newsletter",
+      "title": "Novi proizvodi. Klupske ponude. Katalozi.",
+      "description": "Primajte informacije o novim kolekcijama, sezonskim ponudama i klupskim promocijama izravno u svoj inbox.",
+      "consent_prefix": "Pretplatom prihvaćate našu",
+      "privacy_link": "politiku privatnosti",
+      "placeholder": ""
+    },
+
+    "columns": {
+      "social": "Društvene mreže",
+      "shop": "Kupovina",
+      "help": "Pomoć",
+      "legal": "Pravno"
+    },
+
+    "social": {
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "instagram_href": "#",
+      "facebook_href": "#"
+    },
+
+    "shop": {
+      "new": "Novo",
+      "sale": "Akcija",
+      "club": "Club Shop",
+      "teamwear": "Teamwear",
+      "essentials": "Essentials",
+      "jnr_teamwear": "Teamwear",
+      "jnr_essentials": "Essentials"
+    },
+
+    "help": {
+      "shipping": "Dostava",
+      "returns": "Povrati",
+      "faq": "Česta pitanja",
+      "contact": "Kontakt"
+    },
+
+    "legal": {
+      "privacy": "Politika privatnosti",
+      "terms": "Uvjeti korištenja",
+      "cookies": "Politika kolačića"
+    },
+
+    "bottom": {
+      "copyright": "Fundus Sport • Službena Macron trgovina",
+      "placeholder": ""
+    }
+  },
+  "teamwear": {
+    "sports": {
+      "football": "Nogomet",
+      "basketball": "Košarka",
+      "volleyball": "Odbojka",
+      "running": "Trčanje"
+    },
+
+    "jump": {
+      "featured": "Izdvojeni proizvodi",
+      "sports": "Kupnja po sportu",
+      "how": "Kako funkcionira",
+      "b2b": "B2B narudžbe",
+      "b": "nesto novo"
+    },
+
+    "card": {
+      "eyebrow": "Sportska odjeća",
+      "explore": "Istraži"
+    },
+
+    "hero": {
+      "eyebrow": "Sportska odjeća",
+      "title_1": "Treniraj jače,",
+      "title_2": "igraj pametnije.",
+      "title_3": "Odaberi odjeću po sportu",
+      "text": "Odaberi sport i istraži dresove, trening setove i slojeve za zagrijavanje. Stvoreno za klubove, ekipe i sportaše koji traže dosljednost.",
+      "cta_featured": "Izdvojeni proizvodi",
+      "cta_sports": "Kupnja po sportu",
+      "cta_essentials": "Pregledaj Sportsku opremu",
+      "quick_nav": "Brza navigacija"
+    },
+
+    "featured": {
+      "eyebrow": "Odabrano iz Sportske odjeće",
+      "title": "Izdvojeni Sportski proizvodi",
+      "desc_prefix": "Proizvodi se povlače uživo iz Woo kategorije",
+      "desc_category": "teamwear",
+      "desc_suffix": ". (Kasnije: sport filter, zalihe iz ERP-a, razine cijena.)",
+      "cta_all": "Pogledaj svu Sportsku odjeću →",
+      "empty_title_prefix": "Trenutno nema proizvoda u kategoriji",
+      "empty_title_category": "teamwear",
+      "empty_title_suffix": ".",
+      "empty_help": "U Woo: Products → Categories → provjeri jesu li proizvodi dodijeljeni kategoriji teamwear."
+    },
+
+    "sportsSection": {
+      "eyebrow": "Kupnja po sportu",
+      "title": "Odaberi sport — vodimo te do prave opreme",
+      "text": "Stranica je napravljena da smanji korake: navigacija prvo po sportu, konzistentna struktura proizvoda i jasan put do dresova i essentials opreme.",
+      "count_suffix": "sportova (privremeno)"
+    },
+
+    "how": {
+      "eyebrow": "Kako funkcionira",
+      "title": "Napravljeno za ekipe, ne samo za košarice",
+      "text": "Tok je jednostavan: odaberi sport → odaberi dres/trening → dodaj dodatnu sportsku opremu. Kasnije dodajemo real-time zalihe, veličine i tiered pricing.",
+      "cta_club": "Idi na Club Shop",
+      "cta_new": "Kupuj novitete",
+      "info_1_title": "Navigacija po sportu",
+      "info_1_text": "Korisnik kreće od sporta i odmah dolazi u pravi ‘svijet’ proizvoda.",
+      "info_2_title": "Konzistentni setovi",
+      "info_2_text": "Dresovi, trening setovi i slojevi su strukturirani za brze ekipne narudžbe (privremeno).",
+      "info_3_title": "Spremno za budućnost",
+      "info_3_text": "Uskoro: Woo atributi, veličine i ERP sinkronizacija zaliha — bez redizajna UI-ja."
+    },
+
+    "b2b": {
+      "eyebrow": "B2B narudžbe",
+      "title": "Klubski računi omogućavaju brže naručivanje i prilagođene cijene",
+      "text": "Registrirani klubovi i organizacije mogu pristupiti strukturiranom naručivanju, prilagođenim cijenama i čišćem toku kupnje. Nakon što se prijavite, vaš tim može brže pregledavati proizvode i ponovno naručivati ​​uz manje administrativnog posla.",
+      "cta_offer": "Prijavi se za klupske cijene",
+      "cta_add": "Kupuj proizvode",
+
+      "tip_eyebrow": "Savjet",
+      "tip_title": "Tipičan tok narudžbe:",
+      "tip_1": "Odaberi sport i opremu",
+      "tip_2": "Dodaj warm-up slojeve",
+      "tip_3": "Dodaj čarape / torbe / dodatke",
+      "tip_4": "Checkout (B2B cijene nakon prijave)",
+
+      "back_top": "Povratak na vrh ↑"
+    },
+
+    "sportsCards": {
+      "football": {
+        "desc": "Dresovi, trening setovi i slojevi za zagrijavanje — spremno za maksimum.",
+        "b1": "Natjecateljski dresovi",
+        "b2": "Trening setovi",
+        "b3": "Warm-up i jakne"
+      },
+      "basketball": {
+        "desc": "Performance sportska odjeća i prozračna oprema za tempo cijelog terena.",
+        "b1": "Dresovi za utakmicu",
+        "b2": "Oprema za trening",
+        "b3": "Kompresija i slojevi"
+      },
+      "volleyball": {
+        "desc": "Oprema za dvoranu s potpunom slobodom pokreta i čistim identitetom ekipe.",
+        "b1": "Kompleti za natjecanje",
+        "b2": "Majice za trening",
+        "b3": "Oprema za prezentaciju"
+      },
+      "running": {
+        "desc": "Lagani trening komadi, slojevi i udobnost za svaku sesiju.",
+        "b1": "Lagane majice",
+        "b2": "Hlačice i tajice",
+        "b3": "Slojevi za trening"
+      }
+    }
+  },
+  "commonn": {
+    "explore": "Istraži",
+    "quickNav": "Brza navigacija",
+    "backToTop": "Povratak na vrh ↑",
+    "requestOffer": "Zatraži ponudu",
+    "juniorEssentials": "Shop",
+    "categoriesPlaceholder": "kategorija"
+  },
+  "essentials": {
+    "pill": "Sportska oprema",
+    "jump": {
+      "categories": "Kategorije",
+      "how": "Kako funkcionira",
+      "b2b": "B2B naručivanje"
+    },
+    "hero": {
+      "alt": "Sportska oprema",
+      "eyebrow": "Sportska oprema",
+      "title1": "Detalji su bitni",
+      "title2": "Upotpuni opremu dodacima.",
+      "desc": "Sve oko kompleta: torbe, čarape, base layeri i trening dodaci. Za sportaše, timove i klubove — brzo odaberi, lako ponovi narudžbu.",
+      "ctaCategories": "Istraži kategorije",
+      "ctaTeamwear": "Pregledaj Sportsku odjeću"
+    },
+    "sectionCats": {
+      "eyebrow": "Sportska oprema",
+      "title": "Dodaj sportsku opremu u par sekundi",
+      "desc": "Od korisnih dodataka do opreme za svakodnevni trening i natjecanje, ovdje možeš brzo pronaći proizvode koji prirodno nadopunjuju klupsku i individualnu sportsku rutinu"
+    },
+    "cats": {
+      "bags": {
+        "title": "Torbe i ruksaci",
+        "desc": "Putne, trening i timske torbe za svakodnevnu upotrebu.",
+        "bullets": ["Timske torbe", "Ruksaci", "Putni dodaci"]
+      },
+      "baselayers": {
+        "title": "Base layeri",
+        "desc": "Termo i udobni slojevi za svako godišnje doba.",
+        "bullets": ["Termo majice", "Kompresija", "Slojevita odjeća"]
+      },
+      "socks": {
+        "title": "Čarape",
+        "desc": "Sportske čarape — spremno za performans.",
+        "bullets": ["Sportske čarape", "Trening paketi", "Udobno prianjanje"]
+      },
+      "accessories": {
+        "title": "Dodaci",
+        "desc": "Trake, kape, rukavice — detalji koji dobivaju utakmice.",
+        "bullets": ["Rukavice i kape", "Trake i dodaci", "Sportski dodaci"]
+      },
+      "recovery": {
+        "title": "Recovery",
+        "desc": "Topli slojevi i udobnost izvan terena — za put i odmor.",
+        "bullets": ["Topli slojevi", "Udobna odjeća", "Spremno za put"]
+      },
+      "equipment": {
+        "title": "Oprema",
+        "desc": "Trening rekviziti i svakodnevna oprema.",
+        "bullets": [
+          "Trening rekviziti",
+          "Svakodnevna oprema",
+          "Timski essentials"
+        ]
+      }
+    },
+    "how": {
+      "eyebrow": "Sportska odjeća",
+      "title": "Odjeća za trening i utakmice",
+      "desc": "U ovom dijelu pronađi Macron sportsku odijeću za klubove, timove i individualne kupce - od dresova i trenirki do majica, hoodica i jakni, uz prepoznatljivu kvalitetu i moderan sportski izgled.",
+      "ctaNew": "Pogledaj odijeću",
+      "ctaClub": "Idi na Club Shop"
+    },
+    "how1": {
+      "eyebrow": "Sportska oprema",
+      "title": "Sportski dodaci za trening i utakmice",
+      "desc": "Od praktičnih dodataka do neizostavne sportske opreme, ovaj odjel okuplja sportske dodatke koji prate trening, natjecanja i svakodnevnu sportsku rutinu - uz funkcionalnost, kvalitetu i prepoznatljiv",
+      "ctaNew": "Pogledaj sportsku opremu",
+      "ctaClub": "Idi na Club Shop"
+    },
+    "how1Cards": {
+      "c1": {
+        "title": "Za svakodnevnu upotrebu",
+        "text": "Odaberi dodatke i sportsku opremu prilagođenu svakodnevnom treningu, putovanjima i nastupima."
+      },
+      "c2": {
+        "title": "Macron kvaliteta",
+        "text": "Orginalni Macron sportski dodaci s naglaskom na pouzdanost, funkcionalnost i dugotrajnost."
+      },
+      "c3": {
+        "title": "Za klubove i pojedince",
+        "text": "Idealno za klupske narudžbe, ali i za sportaše koji žele kvalitetne dodatke u svakodnevnoj uporabi."
+      }
+    },
+    "howCards": {
+      "c1": {
+        "title": "Za trening i utakmicu",
+        "text": "Odaberi odijeću prilagođenu svakodnevnom treningu, putovanjima i nastupima."
+      },
+      "c2": {
+        "title": "Macron kvaliteta",
+        "text": "Orginalni Macron artikli s naglaskom na udobnost, izdržljivost i profesionalni izgled."
+      },
+      "c3": {
+        "title": "Za klubove i pojedince",
+        "text": "Ponuda za timsku narudžbu, ali i za pojedinačne kupce koji žele vrhunsku kvalitetu."
+      }
+    },
+    "b2b": {
+      "eyebrow": "B2B naručivanje",
+      "title": "Klubovi i organizacije dobivaju tiered cijene",
+      "desc": "Kad je login uključen, timovi automatski vide svoje cijene i brže naručuju. Manje administracije i čišći checkout."
+    },
+    "check": {
+      "title": "Brzi checklist",
+      "subtitle": "Tipični dodaci za timove:",
+      "bullets": [
+        "Paketi čarapa za utakmice i trening",
+        "Timske torbe / ruksaci",
+        "Base layeri za zimske treninge",
+        "Dodaci (trake, rukavice, kape)"
+      ]
+    }
+  },
+
+  "commo": {
+    "explore": "Istraži",
+    "backToTop": "Povratak na vrh ↑",
+    "shopNewArrivals": "Kupi novitete"
+  },
+  "jnrTeamwear": {
+    "pill": "JNR Sportska odjeća",
+    "card": {
+      "eyebrow": "Sportska kolekcija"
+    },
+    "hero": {
+      "alt": "Junior Sportska odjeća",
+      "eyebrow": "JNR Sportska odjeća",
+      "title1": "Za mlade sportaše",
+      "title2": "koji svaki dan grade samopouzdanje.",
+      "desc": "Dobra oprema nije samo “da lijepo izgleda” — pomaže djeci da se osjećaju dijelom tima, treniraju s ponosom i izađu na teren s više sigurnosti. Odaberi sport i kreni slagati njihovu pobjedničku rutinu.",
+      "ctaSports": "Istraži junior sportove",
+      "ctaEssentials": "Junior Sportka oprema"
+    },
+    "trust": {
+      "c1": {
+        "title": "Stvoreno za kretanje",
+        "text": "Udobni komadi koji djeci daju slobodu igre."
+      },
+      "c2": {
+        "title": "Timski duh",
+        "text": "Oprema koja im daje osjećaj pripadnosti."
+      },
+      "c3": {
+        "title": "Spremno za rast",
+        "text": "Veličine i zalihe postaju dinamične uz Woo + ERP kasnije."
+      }
+    },
+    "sectionSports": {
+      "eyebrow": "Junior kolekcije",
+      "title": "Odaberi sport. Složi opremu.",
+      "desc": "Pregled po sportu olakšava roditeljima i trenerima: odaberi sport i brzo pronađi pravi komplet i trening komade.",
+      "ctaSenior": "Senior Sportska odjeća"
+    },
+    "sports": {
+      "football": {
+        "title": "Nogomet",
+        "desc": "Junior dresovi, trening setovi i oprema za zagrijavanje.",
+        "bullets": ["Kompleti za utakmice", "Trening setovi", "Zagrijavanje"]
+      },
+      "basketball": {
+        "title": "Košarka",
+        "desc": "Junior dresovi i slojevi spremni za igru — za puno kretanja.",
+        "bullets": ["Dresovi", "Hlačice i setovi", "Topli slojevi"]
+      },
+      "volleyball": {
+        "title": "Odbojka",
+        "desc": "Lagani, udobni kompleti za sigurnost na terenu.",
+        "bullets": [
+          "Natjecateljski kompleti",
+          "Trening majice",
+          "Court sportska oprema"
+        ]
+      },
+      "running": {
+        "title": "Trčanje",
+        "desc": "Lagani junior trening komadi za svakodnevni napredak.",
+        "bullets": ["Prozračni slojevi", "Trening majice", "Sloboda pokreta"]
+      }
+    },
+    "why": {
+      "eyebrow": "Zašto je važno",
+      "title": "Ulaganje u djecu je ulaganje u disciplinu.",
+      "desc": "Kad se djeca osjećaju spremno, drugačije pristupaju treningu — navika se gradi lakše, samopouzdanje raste, a napredak se brže vidi. Dobra oprema podržava taj put."
+    },
+    "whyCards": {
+      "c1": {
+        "title": "Samopouzdanje od prvog dana",
+        "text": "Pravi komplet pomaže djeci da se osjećaju kao dio ekipe — i zato se vraćaju."
+      },
+      "c2": {
+        "title": "Udobnost = fokus",
+        "text": "Udobni komadi smanjuju distrakcije pa se djeca fokusiraju na igru i učenje."
+      },
+      "c3": {
+        "title": "Lakše za roditelje i trenere",
+        "text": "Navigacija po sportu štedi vrijeme kod kupnje za tim ili grupu."
+      }
+    },
+    "bottomCtas": {
+      "ctaEssentials": "Dodaj Junior Sportsku opremu",
+      "ctaClub": "Pregledaj Club Shop"
+    }
+  },
+  "jnrEssentials": {
+    "pill": "JNR Sportska oprema i dodaci",
+    "hero": {
+      "alt": "Junior sportska oprema i dodaci",
+      "eyebrow": "JNR Sportska oprema i dodaci",
+      "title1": "Detalji koji grade",
+      "title2": "jaku rutinu.",
+      "desc": "Dijete koje dolazi spremno trenira s više sigurnosti.Sportska oprema nisu “dodaci” — to su navike: torba spremna na vrijeme, topli sloj nakon treninga, čarape koje dobro sjednu i sitnice koje održavaju kontinuitet.",
+      "ctaCats": "Istraži kategorije",
+      "ctaTeamwear": "Junior Sportska odjeća"
+    },
+    "mini": {
+      "c1": {
+        "title": "Spremna djeca brže napreduju",
+        "text": "Kontinuitet počinje malim stvarima."
+      },
+      "c2": {
+        "title": "Udobnost na prvom mjestu",
+        "text": "Sportska oprema i dodaci pomažu djeci da se fokusiraju na sport."
+      },
+      "c3": { "title": "Traje i traje", "text": "Službena Macron kvaliteta." }
+    },
+    "grid": {
+      "eyebrow": "Junior kategorije",
+      "title": "Sve oko kompleta",
+      "desc": "Brzo odaberi sportske dodatke i složi kompletan junior setup — za trening, školu i utakmicu."
+    },
+    "cats": {
+      "bags": {
+        "title": "Torbe i ruksaci",
+        "desc": "Od škole do treninga — organizirano, izdržljivo i spremno za tim.",
+        "bullets": ["Torbe za trening", "Ruksaci", "Timska pohrana"]
+      },
+      "baselayers": {
+        "title": "Base layer",
+        "desc": "Toplina i udobnost da se djeca fokusiraju — ne smrznu.",
+        "bullets": [
+          "Toplinski komfor",
+          "Sloboda pokreta",
+          "Jednostavno slojevanje"
+        ]
+      },
+      "socks": {
+        "title": "Čarape",
+        "desc": "Čarape za utakmicu i trening koje prate svaki tempo.",
+        "bullets": [
+          "Spremno za utakmicu",
+          "Paketi za trening",
+          "Udobnost svaki dan"
+        ]
+      },
+      "accessories": {
+        "title": "Dodaci",
+        "desc": "Sitnice koje rade veliku razliku — kape, rukavice i add-on komadi.",
+        "bullets": ["Kape i rukavice", "Dodaci", "Svaki dan essentials"]
+      },
+      "extras": {
+        "title": "Trening dodaci",
+        "desc": "Sve oko kompleta — gradi rutinu korak po korak.",
+        "bullets": ["Topli slojevi", "Dodatna oprema", "Podrška za utakmicu"]
+      },
+      "equipment": {
+        "title": "Oprema",
+        "desc": "Junior sportska oprema i dodaci koji zaokružuju iskustvo.",
+        "bullets": ["Trening alati", "Essentials", "Tim osnove"]
+      }
+    },
+    "why": {
+      "eyebrow": "Roditelji i treneri",
+      "title": "Olakšaj trening — i učini ga dosljednijim.",
+      "desc": "Najbolja investicija je ona koju djeca osjećaju svaki dan. Essentials pomažu da dođu spremni, bolje se oporave i ostanu motivirani za sport."
+    },
+    "whyCards": {
+      "c1": {
+        "title": "Rutina pobjeđuje",
+        "text": "Spremna torba, pravi slojevi, sportska oprema pri ruci — manje stresa, više fokusa."
+      },
+      "c2": {
+        "title": "Udobnost ih zadržava",
+        "text": "Udobne osnove pomažu djeci da ostanu sigurni i motivirani cijelu sezonu."
+      },
+      "c3": {
+        "title": "Sljedeći korak",
+        "text": "Woo filteri + ERP zalihe i veličine učinit će ovu sekciju potpuno dinamičnom."
+      }
+    },
+    "bottomCtas": {
+      "ctaTeamwear": "Natrag na Junior Sportska odjeća",
+      "ctaSenior": "Senior Sportska oprema i dodaci"
+    }
+  },
+  "teamwearMenu": {
+    "totalLook": "Total Look",
+    "football": "Nogomet",
+    "matchdayTraining": "Utakmica i trening",
+    "rugby": "Ragbi",
+    "basketball": "Košarka",
+    "netball": "Netball",
+    "volleyball": "Odbojka",
+    "cricket": "Kriket",
+    "racketSports": "Reketni sportovi",
+    "items": {
+      "academyEvo": "Academy Evo",
+      "energy": "Energy",
+      "excellence": "Excellence",
+      "glory": "Glory",
+      "thunder": "Thunder",
+      "victory": "Victory",
+
+      "footballBundles": "Nogometni kompleti (bundle)",
+      "footballShirts": "Nogometne majice",
+      "footballShorts": "Nogometne hlačice",
+      "footballSocks": "Nogometne čarape",
+      "footballs": "Lopte",
+      "goalkeeperGloves": "Golmanske rukavice",
+      "goalkeeperShirts": "Golmanske majice",
+      "goalkeeperTraining": "Trening za golmane",
+      "referee": "Suci",
+      "shinpads": "Štitnici za potkoljenicu",
+
+      "accessories": "Dodaci",
+      "bags": "Torbe",
+      "baseLayers": "Base layer",
+      "bundles": "Kompleti (bundle)",
+      "equipment": "Oprema",
+      "hoodies": "Hudice",
+      "jackets": "Jakne",
+      "poloShirts": "Polo majice",
+      "socks": "Čarape",
+      "tracksuitBottoms": "Donji dio trenirke",
+      "tracksuitJackets": "Gornji dio trenirke",
+      "trainingBottoms": "Hlače za trening",
+      "trainingJerseys": "Dresovi za trening",
+      "trainingShorts": "Hlačice za trening",
+      "trainingTshirts": "Majice za trening",
+
+      "rugbyAccessories": "Ragbi dodaci",
+      "rugbyBalls": "Ragbi lopte",
+      "rugbyBundles": "Ragbi kompleti (bundle)",
+      "rugbyShirts": "Ragbi majice",
+      "rugbyShorts": "Ragbi hlačice",
+      "rugbySocks": "Ragbi čarape",
+      "rugbyTraining": "Ragbi trening",
+
+      "basketballShorts": "Košarkaške hlačice",
+      "mensBasketballVestsShirts": "Muški košarkaški dresovi i majice",
+      "womensBasketballVestsShirts": "Ženski košarkaški dresovi i majice",
+
+      "netballShirts": "Netball majice",
+      "netballShorts": "Netball hlačice",
+
+      "mensVolleyballShirts": "Muške odbojkaške majice",
+      "mensVolleyballShorts": "Muške odbojkaške hlačice",
+      "womensVolleyballShirts": "Ženske odbojkaške majice",
+      "womensVolleyballShorts": "Ženske odbojkaške hlačice",
+
+      "cricketBundles": "Kriket kompleti (bundle)",
+      "cricketPullovers": "Kriket puloveri",
+      "cricketShirts": "Kriket majice",
+      "cricketTrousers": "Kriket hlače",
+
+      "rackets": "Reketi",
+      "racketAccessories": "Dodaci",
+      "mensRacketSportsShirts": "Muške majice za reketne sportove",
+      "mensRacketSportsShorts": "Muške hlačice za reketne sportove",
+      "womensRacketSportsShirts": "Ženske majice za reketne sportove",
+      "womensRacketSportsShorts": "Ženske hlačice za reketne sportove"
+    }
+  },
+
+  "commoni": {
+    "close": "Zatvori"
+  },
+
+  "navi": {
+    "snrEssentials": "Sportska oprema i dodaci"
+  },
+
+  "menuse": {
+    "viewSection": "Pogledaj",
+    "viewAllEssentials": "Pogledaj sve Essentials",
+
+    "essentials": {
+      "sections": {
+        "accessories": "Dodaci",
+        "bottoms": "Donji dijelovi",
+        "gymFitness": "Teretana i fitness",
+        "jackets": "Jakne",
+        "running": "Trčanje",
+        "socks": "Čarape",
+        "tops": "Gornji dijelovi",
+        "winter": "Zimska oprema"
+      },
+      "items": {
+        "accessories": "Dodaci",
+        "backpacks": "Ruksaci",
+        "footwear": "Obuća",
+        "gymBags": "Torbe za trening",
+        "hatsGlovesHeadwear": "Kape, rukavice i pokrivala",
+        "travelBags": "Putne torbe",
+        "shorts": "Kratke hlače",
+        "sweatpants": "Trenerke",
+        "tracksuitBottoms": "Donji dio trenirke",
+        "trainingBottoms": "Hlače za trening",
+        "hoodiesMidlayers": "Hudice i srednji slojevi",
+        "tshirtsVests": "Majice i topovi",
+        "gilets": "Prsluci",
+        "meshFleeceLinedJackets": "Jakne s flis podstavom",
+        "paddedJackets": "Podstavljene jakne",
+        "windbreakers": "Vjetrovke",
+        "mensRunning": "Muško trčanje",
+        "runningSocks": "Čarape za trčanje",
+        "womensRunning": "Žensko trčanje",
+        "sportSocks": "Sportske čarape",
+        "trainerSocks": "Niske čarape",
+        "hoodies": "Hudice",
+        "midlayers": "Srednji slojevi",
+        "poloShirts": "Polo majice",
+        "tshirts": "Majice",
+        "tracksuitJackets": "Gornji dio trenirke",
+        "baseLayers": "Bazni slojevi",
+        "winterJackets": "Zimske jakne"
+      }
+    }
+  },
+  "navig": {
+    "jnrTeamwear": "JNR Sportska odjeća"
+  },
+  "menuseJnrTeamwear": {
+    "viewSection": "Pogledaj",
+    "viewAllJnrTeamwear": "Pogledaj sve JNR Sportsku odjeću",
+    "sections": {
+      "totalLook": "Total Look",
+      "football": "Nogomet",
+      "matchdayTraining": "Utakmica i trening",
+      "rugby": "Rugby",
+      "basketball": "Košarka",
+      "netball": "Netball",
+      "volleyball": "Odbojka",
+      "cricket": "Kriket",
+      "racketSports": "Reketni sportovi"
+    },
+    "items": {
+      "academyEvo": "Academy Evo",
+      "energy": "Energy",
+      "excellence": "Excellence",
+      "glory": "Glory",
+      "thunder": "Thunder",
+      "victory": "Victory",
+
+      "footballBundles": "Nogometni paketi",
+      "footballShirts": "Nogometne majice",
+      "referee": "Sudac",
+      "footballShorts": "Nogometne hlačice",
+      "footballSocks": "Nogometne čarape",
+      "footballs": "Nogometne lopte",
+      "goalkeeperGloves": "Golmanske rukavice",
+      "goalkeeperShirts": "Golmanske majice",
+      "goalkeeperTraining": "Golmanski trening",
+      "shinpads": "Štitnici",
+
+      "accessories": "Dodaci",
+      "bags": "Torbe",
+      "baseLayers": "Bazni slojevi",
+      "bundles": "Paketi",
+      "equipment": "Oprema",
+      "hoodies": "Hudice",
+      "jackets": "Jakne",
+      "poloShirts": "Polo majice",
+      "socks": "Čarape",
+      "tracksuitBottoms": "Donji dio trenirke",
+      "tracksuitJackets": "Gornji dio trenirke",
+      "trainingBottoms": "Hlače za trening",
+      "trainingJerseys": "Trening dresovi",
+      "trainingShorts": "Trening hlačice",
+      "trainingTshirts": "Trening majice",
+
+      "rugbyAccessories": "Rugby dodaci",
+      "rugbyBalls": "Rugby lopte",
+      "rugbyBundles": "Rugby paketi",
+      "rugbyShirts": "Rugby majice",
+      "rugbyShorts": "Rugby hlačice",
+      "rugbySocks": "Rugby čarape",
+      "rugbyTraining": "Rugby trening",
+
+      "basketballShorts": "Košarkaške hlačice",
+      "mensBasketballVestsShirts": "Muške košarkaške majice i dresovi",
+      "womensBasketballVestsShirts": "Ženske košarkaške majice i dresovi",
+
+      "netballShirts": "Netball majice",
+      "netballShorts": "Netball hlačice",
+
+      "mensVolleyballShirts": "Muške odbojkaške majice",
+      "mensVolleyballShorts": "Muške odbojkaške hlačice",
+      "womensVolleyballShirts": "Ženske odbojkaške majice",
+      "womensVolleyballShorts": "Ženske odbojkaške hlačice",
+
+      "cricketBundles": "Kriket paketi",
+      "cricketPullovers": "Kriket puloveri",
+      "cricketShirts": "Kriket majice",
+      "cricketTrousers": "Kriket hlače",
+
+      "mensRacketSportsShirts": "Muške majice za reketne sportove",
+      "mensRacketSportsShorts": "Muške hlačice za reketne sportove",
+      "womensRacketSportsShirts": "Ženske majice za reketne sportove",
+      "womensRacketSportsShorts": "Ženske hlačice za reketne sportove"
+    }
+  },
+  "jnrTeamwearPage": {
+    "heroTitle1": "Za mlade sportaše",
+    "heroTitle2": "koji svaki dan grade samopouzdanje.",
+    "heroDesc": "Odaberi sport i kreni slagati njihovu pobjedničku rutinu.",
+    "ctaExplore": "Istraži juniorske sportove",
+    "ctaEssentials": "Juniorska oprema i dodaci",
+    "sectionEyebrow": "Juniorske kolekcije",
+    "sectionTitle": "Odaberi sport. Složi komplet.",
+    "sectionDesc": "Pregled po sportu olakšava roditeljima i trenerima.",
+    "ctaSenior": "Senior Sportska odjeća",
+    "ctaNewArrivals": "Novo u ponudi",
+    "whyEyebrow": "Zašto je važno",
+    "whyTitle": "Ulaganje u djecu je ulaganje u disciplinu.",
+    "whyDesc": "Dobar komplet podržava taj put.",
+    "backToTop": "Povratak na vrh",
+    "info1Title": "Samopouzdanje od prvog dana",
+    "info1Text": "Pravi komplet pomaže djeci da se osjećaju kao dio tima.",
+    "info2Title": "Udobnost = fokus",
+    "info2Text": "Udobna oprema smanjuje distrakcije i pomaže koncentraciji.",
+    "info3Title": "Lakše za roditelje i trenere",
+    "info3Text": "Navigacija po sportu štedi vrijeme kod kupnje za grupu.",
+    "ctaAddEssentials": "Dodaj juniorske dodatke",
+    "ctaClubShop": "Club Shop",
+    "sportCollection": "Kolekcija po sportu",
+    "explore": "Istraži",
+    "sports": {
+      "footballDesc": "Juniorski dresovi, trenirke i oprema za zagrijavanje.",
+      "basketballDesc": "Juniorske uniforme i slojevi za igru u pokretu.",
+      "volleyballDesc": "Lagani i udobni kompleti za sigurnost na terenu.",
+      "runningDesc": "Lagane juniorske trening stvari za svaki dan.",
+      "bullets": {
+        "matchKits": "Dresovi",
+        "trainingSets": "Trening kompleti",
+        "warmUps": "Oprema za zagrijavanje",
+        "gameJerseys": "Igraće majice",
+        "shortsSets": "Hlačice i kompleti",
+        "warmLayers": "Topli slojevi",
+        "competitionKits": "Natjecateljski kompleti",
+        "trainingTops": "Trening majice",
+        "courtEssentials": "Osnovno za teren",
+        "breathableLayers": "Prozračni slojevi",
+        "trainingTees": "Trening majice",
+        "easyMovement": "Sloboda pokreta"
+      }
+    }
+  },
+
+  "naviga": {
+    "jnrEssentials": "JNR Sportska oprema i dodaci"
+  },
+  "menuseJnrEssentials": {
+    "viewSection": "Pogledaj",
+    "viewAllJnrEssentials": "Pogledaj sve JNR Sportsku opremu i dodatke",
+    "sections": {
+      "accessories": "Dodaci",
+      "bottoms": "Donji dijelovi",
+      "gymFitness": "Teretana i fitness",
+      "jackets": "Jakne",
+      "running": "Trčanje",
+      "socks": "Čarape",
+      "tops": "Gornji dijelovi",
+      "winter": "Zimska oprema"
+    },
+    "items": {
+      "accessories": "Dodaci",
+      "backpacks": "Ruksaci",
+      "footwear": "Obuća",
+      "gymBags": "Torbe za trening",
+      "hatsGlovesHeadwear": "Kape, rukavice i pokrivala",
+      "travelBags": "Putne torbe",
+      "shorts": "Kratke hlače",
+      "sweatpants": "Trenerke",
+      "tracksuitBottoms": "Donji dio trenirke",
+      "trainingBottoms": "Hlače za trening",
+      "hoodiesMidlayers": "Hudice i srednji slojevi",
+      "tshirtsVests": "Majice i topovi",
+      "gilets": "Prsluci",
+      "meshFleeceLinedJackets": "Jakne s mrežicom/flis podstavom",
+      "paddedJackets": "Podstavljene jakne",
+      "windbreakers": "Vjetrovke",
+      "mensRunning": "Muško trčanje",
+      "runningSocks": "Čarape za trčanje",
+      "womensRunning": "Žensko trčanje",
+      "sportSocks": "Sportske čarape",
+      "trainerSocks": "Niske čarape",
+      "hoodies": "Hudice",
+      "midlayers": "Srednji slojevi",
+      "poloShirts": "Polo majice",
+      "tshirts": "Majice",
+      "tracksuitJackets": "Gornji dio trenirke",
+      "baseLayers": "Bazni slojevi",
+      "winterJackets": "Zimske jakne"
+    }
+  },
+
+  "navigac": {
+    "clubShop": "Klupska trgovina"
+  },
+  "menusClubShop": {
+    "viewAllClubs": "Pogledaj sve klubove"
+  },
+  "clubShop": {
+    "meta": {
+      "title": "Klupska trgovina"
+    },
+    "hero": {
+      "kicker": "Klupska trgovina",
+      "title": "Stvoreno za pobjednike.",
+      "subtitle": "Pronađi svoj klub. Nosi identitet.",
+      "desc": "Službene klupske kolekcije — dresovi, trening oprema i fanwear. Navigacija A–Ž i do kluba si u par sekundi. (Placeholder — Woo dolazi sljedeće.)",
+      "ctaBrowse": "Pregledaj klubove",
+      "jumpToLetter": "Skoči na slovo"
+    },
+    "features": {
+      "one": {
+        "title": "Za pobjednike",
+        "desc": "Svaka kolekcija je složena za performanse, identitet i ponos kluba."
+      },
+      "two": {
+        "title": "B2B spremno",
+        "desc": "Klubovi dobivaju posebne cijene i ponude nakon prijave (placeholder)."
+      },
+      "three": {
+        "title": "Brzo do kluba",
+        "desc": "A–Ž navigacija + čiste sekcije. Dva klika do prave opreme."
+      }
+    },
+    "directory": {
+      "kicker": "A–Ž popis",
+      "title": "Odaberi klub i kreni u kupnju",
+      "desc": "Klubovi su posloženi abecedno za instant navigaciju. Svaka klupska stranica kasnije ide preko Woo kategorija + ERP zaliha i cijena.",
+      "countSuffix": "klubova (placeholder)",
+      "clubsLabel": "Klubovi",
+      "clubWord": "klub"
+    },
+    "card": {
+      "kicker": "Klupska kolekcija",
+      "desc": "Dresovi, trening oprema i fanwear — složeno za ovaj klub."
+    },
+    "cta": {
+      "one": {
+        "title": "Za klubove i organizacije",
+        "desc": "Zatraži B2B cijene i ponude (placeholder) — optimizirano za količinske narudžbe."
+      },
+      "two": {
+        "title": "Originalna Macron oprema",
+        "desc": "Službene kolekcije. Dosljedne veličine, premium materijali, fokus na performanse."
+      },
+      "three": {
+        "title": "Brza navigacija",
+        "desc": "A–Ž skok + čiste sekcije. Bez nepotrebnih klikova do pravog kita."
+      }
+    }
+  },
+  "checkout": {
+    "title": "Naplata"
+  },
+  "orderConfirmed": {
+    "kicker": "Narudžba potvrđena",
+    "title": "Hvala!",
+    "orderId": "Broj narudžbe:",
+    "subtotal": "Međuzbroj",
+    "discount": "Popust",
+    "total": "Ukupno",
+    "note": "Iznosi su potvrđeni na serveru.",
+    "goAccount": "Moj račun",
+    "continueShopping": "Nastavi kupnju"
+  },
+  "pages": {
+    "clubShopClub": {
+      "back": "Natrag na Club Shop",
+      "badge": "Klupska kolekcija",
+      "headingLead": "Službeni proizvodi za ovaj klub — dresovi, trening oprema i fanwear.",
+      "headingNote": "(Placeholder podaci — Woo/ERP uskoro.)",
+      "ctaShop": "Kupi kolekciju",
+      "ctaSale": "Pogledaj akcije",
+      "tileExplore": "Istraži",
+      "tiles": {
+        "matchKits": {
+          "title": "Dresovi",
+          "desc": "Domaći / Gostujući / Treći (placeholder)"
+        },
+        "training": {
+          "title": "Trening",
+          "desc": "Warm-up i setovi za trening (placeholder)"
+        },
+        "fanwear": {
+          "title": "Fanwear",
+          "desc": "Navijačka oprema (placeholder)"
+        },
+        "accessories": {
+          "title": "Dodaci",
+          "desc": "Torbe, čarape, sitna oprema (placeholder)"
+        }
+      },
+      "info": {
+        "assortment": {
+          "title": "Asortiman po klubu",
+          "text": "Proizvodi će se filtrirati po klubu kroz Woo kategorije/tagove."
+        },
+        "b2b": {
+          "title": "B2B cijene",
+          "text": "Razine popusta po klupskom računu (profiles.discount_rate)."
+        },
+        "stock": {
+          "title": "Sinkronizacija zalihe",
+          "text": "ERP zaliha i veličine će se automatski ažurirati."
+        }
+      }
+    }
+  },
+  "cart": {
+    "page": {
+      "title": "Košarica",
+      "subtitle": "Provjeri artikle prije naplate"
+    },
+    "loading": "Učitavam košaricu...",
+    "empty": {
+      "title": "Košarica je prazna.",
+      "subtitle": "Pregledaj proizvode i dodaj prvi artikl.",
+      "cta": "Nastavi kupnju"
+    },
+    "items": {
+      "title": "Artikli",
+      "clear": "Isprazni košaricu"
+    },
+    "summary": {
+      "title": "Sažetak",
+      "subtotal": "Međuzbroj",
+      "delivery": "Dostava",
+      "delivery_note": "Izračun na naplati",
+      "discount": "Popust",
+      "discount_note": "Primjenjuje se nakon prijave",
+      "total": "Ukupno",
+      "cta_checkout": "Na naplatu",
+      "cta_continue": "Nastavi kupnju",
+      "note_secure": "Sigurna naplata",
+      "note_returns": "Politika povrata "
+    }
+  },
+  "item": {
+    "size": "Veličina",
+    "unit_price": "Cijena po komadu",
+    "remove": "Ukloni"
+  },
+  "a11y": {
+    "dec_qty": "Smanji količinu",
+    "inc_qty": "Povećaj količinu",
+    "qty_select": "Odabir količine"
+  },
+  "catalogs": {
+    "title1": "Nogomet 2026",
+    "title2": "Rugbi",
+    "title3": "Sport"
+  },
+  "granFutbolista": {
+    "kicker": "GRAN FUTBOLISTA",
+    "hero": {
+      "title": "Gran Futbolista Camps",
+      "subtitle": "Petodnevni kampovi u Novigradu i Rovinju za djecu 7–15 godina",
+      "intro": "Na ovoj stranici možeš prijaviti djecu za kamp i kupiti Gran Futbolista proizvode na našem shopu.",
+      "campBold": "prijaviti",
+      "shopBold": "kupiti Gran Futbolista proizvode",
+      "ctaCamp": "Prijavi dijete",
+      "ctaShop": "Kupi opremu (Shop)",
+      "facts": {
+        "dates": "Datumi",
+        "location": "Lokacija",
+        "age": "Dob",
+        "price": "Cijena"
+      }
+    },
+
+    "products": {
+      "kicker": "Oprema i artikli",
+      "title": "Kupi Gran Futbolista artikle na našem shopu",
+      "text": "Klikom na proizvod ideš direktno na Shop s već primijenjenim filterom, a uskoro širimo ponudu.",
+      "openShop": "Otvori Shop →",
+      "learnMore": "Saznaj više",
+      "allInShop": "Sve u shopu",
+      "items": [
+        {
+          "title": "Kratke majice (Gran Futbolista)",
+          "desc": "Premium kratke majice za kamp, trening i putovanja. Udobno, elegantno i izdržljivo.",
+          "badge": "Shop"
+        },
+        {
+          "title": "Polo-majice (Gran Futbolista)",
+          "desc": "Kvalitetna polo majica za kamp i slobodno vrijeme. Idealna za večernje aktivnosti.",
+          "badge": "Shop"
+        },
+        {
+          "title": "Trenerke",
+          "desc": "U pripremi — uskoro proširujemo asortiman. Prati ponudu na shopu.",
+          "badge": "Coming soon"
+        }
+      ]
+    },
+
+    "video": {
+      "kicker": "Video",
+      "title": "Pogledaj atmosferu i način treninga",
+      "text": "Kampovi su osmišljeni kao intenzivan, ali zabavan program – djeca treniraju, natječu se, razvijaju tehniku i vraćaju se kući s jasnim napretkom.",
+      "fallback": "Vaš preglednik ne podržava video."
+    },
+
+    "features": [
+      {
+        "k": "1",
+        "t": "Trening vrhunske kvalitete",
+        "d": "Profesionalne metode s fokusom na tehnički razvoj i taktičku svijest."
+      },
+      {
+        "k": "2",
+        "t": "Vladanje loptom",
+        "d": "Specijalizirane vježbe: kontrola, dribling, dodavanje i pucanje."
+      },
+      {
+        "k": "3",
+        "t": "Zabavne aktivnosti i natjecanja",
+        "d": "Igre i mini-turniri za timski rad i natjecateljski duh."
+      },
+      {
+        "k": "4",
+        "t": "Tehnologija i elitni treneri",
+        "d": "Moderni pristup pod mentorstvom profesionalnih trenera."
+      }
+    ],
+
+    "details": {
+      "kicker": "Detalji kampa",
+      "title": "Sve što trebate znati",
+      "cards": {
+        "dates": "Datumi",
+        "location": "Lokacija",
+        "ageGroups": "Dobne skupine",
+        "dailySchedule": "Dnevni raspored"
+      },
+      "ageGroupsText": "7–15 (grupirano prema dobi i sposobnostima)",
+      "dailyScheduleText": "{hours} (cjelodnevne aktivnosti)",
+      "includedKicker": "Što je uključeno",
+      "priceLabel": "Cijena:",
+      "ctaApply": "Prijavi se sad"
+    },
+
+    "included": [
+      "Profesionalni trening od strane vrhunskih trenera",
+      "Trening majica, hlačice, boca za vodu i torba za cipele",
+      "Ručak i osvježenja tijekom dana",
+      "Pristup profesionalnim nogometnim objektima",
+      "Zabava na plaži",
+      "Certifikat o završenoj edukaciji"
+    ],
+
+    "schedule": {
+      "kicker": "Dnevni raspored",
+      "items": [
+        {
+          "t": "Jutarnji program",
+          "time": "8:00 – 12:00",
+          "d": "Trening tehnike prema najboljem modelu na svijetu za tehničko usavršavanje."
+        },
+        {
+          "t": "Pauza za ručak",
+          "time": "12:00 – 13:00",
+          "d": "Hranjivi obrok i period odmora."
+        },
+        {
+          "t": "Lakši period nakon ručka",
+          "time": "13:00 – 16:00",
+          "d": "Igre na svježem zraku, individualni treninzi, kupanje, zabavne igre i eSports."
+        },
+        {
+          "t": "Poslijepodnevni program",
+          "time": "16:00 – 18:00",
+          "d": "Mini-turniri, testiranja i razvoj tehnike uz novu tehnologiju treninga."
+        }
+      ]
+    },
+
+    "sidebar": {
+      "kicker": "Kontakt",
+      "phone": "Telefon",
+      "email": "Email",
+      "web": "Web",
+      "equipmentKicker": "Oprema kampa",
+      "ctaShop": "Kupi opremu (Shop)",
+      "ctaSignup": "Prijava za kamp"
+    },
+
+    "equipment": [
+      "Majica za trening",
+      "Hlačice za trening",
+      "Boca za vodu",
+      "Torba za tenisice"
+    ],
+
+    "signup": {
+      "id": "prijava",
+      "kicker": "PRIJAVITE SE SADA",
+      "title": "Osigurajte mjesto vašeg djeteta u Gran Futbolista kampu",
+      "text": "Broj mjesta je ograničen. Nakon slanja prijave, primit ćete upute za plaćanje i dodatne detalje."
+    }
+  },
+
+  "customization": {
+    "hero": {
+      "kicker": "Personaliziraj",
+      "title": "Personaliziraj opremu.",
+      "subtitle": "Imena, brojevi, grbovi i sponzori — profesionalno izvedeno, premium završna obrada.",
+      "ctaShop": "Otvori Shop",
+      "ctaQuote": "Zatraži ponudu",
+      "imageAlt": "Personalizacija"
+    },
+    "sections": {
+      "embroidery": "Vez",
+      "vinyl": "Vinyl tisak",
+      "dtf": "DTF tisak (Direct to Film)",
+      "quickCompare": "Brza usporedba",
+      "files": "Formati datoteka",
+      "placements": "Najčešće pozicije",
+      "faq": "Česta pitanja"
+    },
+    "intro": {
+      "kicker": "O našim metodama personalizacije",
+      "title": "Brza usporedba",
+      "text": "Nudimo više opcija personalizacije ovisno o tipu artikla, kompleksnosti logotipa i budžetu. Ispod su najčešće metode s prednostima/nedostatcima i zahtjevima za datoteke."
+    },
+    "compare": {
+      "criteriaLabel": "Kriterij",
+      "rows": [
+        {
+          "k": "Najbolje za",
+          "a": "Grbovi i mali logo",
+          "b": "Imena/brojevi/sponzori",
+          "c": "Kompleksni višebojni"
+        },
+        {
+          "k": "Izgled",
+          "a": "Premium ušiveno",
+          "b": "Jasno i čisto",
+          "c": "Premium tisak"
+        },
+        {
+          "k": "Trajnost",
+          "a": "Odlična",
+          "b": "Dobra (njega bitna)",
+          "c": "Vrlo dobra"
+        },
+        {
+          "k": "Gradijenti",
+          "a": "Nije idealno",
+          "b": "Može (full colour)",
+          "c": "Odlično"
+        },
+        {
+          "k": "Format",
+          "a": ".DST iz tvog loga",
+          "b": "Vektor preporuka",
+          "c": "Vektor ili hi-res slika"
+        }
+      ]
+    },
+    "placements": [
+      "Lijeva prsa (grb/logo)",
+      "Desna prsa (sponzor / logo)",
+      "Rukav (sponzor / inicijali)",
+      "Leđa (ime + broj)",
+      "Nogavica (mali logo/inicijali)"
+    ],
+    "files": {
+      "text": "Najbolji rezultat dobijemo s vektorima (AI/PDF/EPS). Ako nemaš vektor, pošalji najčišći PNG/JPG visoke rezolucije.",
+      "vectorTitle": "Vektor",
+      "vectorValue": "AI • PDF • EPS",
+      "imageTitle": "Slika",
+      "imageValue": "PNG • JPG (hi-res)"
+    },
+    "methodSubtitles": {
+      "embroidery": "Premium ušiveno",
+      "vinyl": "Jasno i čisto",
+      "dtf": "Kompleksni višebojni"
+    },
+    "methods": {
+      "pricingTitle": "Cijene i priprema",
+      "prosTitle": "Prednosti",
+      "consTitle": "Nedostatci",
+      "embroidery": {
+        "p1": "Vez je proces u kojem se grb ili logo ušiva u artikl pomoću računalno upravljanog stroja. Daje vrhunsku i dugotrajnu završnu obradu te je idealan za klupske grbove i manje logotipe na prsima, rukavu ili nogavici.",
+        "p2": "Za izradu vezenog grba potrebno je pretvoriti datoteku u .DST format (digitizacija). To je jednokratna priprema. Nakon toga, cijena veza se računa po komadu (ovisno o veličini i količini).",
+        "price": "Digitizacija: jednokratna priprema • Vez po komadu: ovisi o veličini/količini",
+        "files": "Preporuka: vektor ili logo visoke rezolucije (AI/PDF/EPS/PNG).",
+        "pros": [
+          "Dugotrajno: odlično podnosi nošenje i pranje",
+          "Premium izgled: najbolji efekt za grbove i male logotipe",
+          "Široka primjena: flis, kape, deblji materijali"
+        ],
+        "cons": [
+          "Može biti skuplje od tiska kod većih logotipa",
+          "Gubi se dio detalja (posebno gradijenti)",
+          "Mali tekst ponekad nije dovoljno čitljiv"
+        ]
+      },
+      "vinyl": {
+        "p1": "Vinyl tisak je rezanje i “čišćenje” folije, zatim termo-prešanje na artikl. Daje jasan, živopisan efekt — savršeno za imena, brojeve, inicijale, tekst i sponzorske logotipe.",
+        "p2": "Za vinyl je idealan vektorski format (AI/PDF/EPS). Ako ga nemaš, možemo napraviti redraw loga prema najčišćoj verziji koju imaš.",
+        "price": "Priprema: samo ako treba redraw • Tisak: isplativo rješenje za imena/brojeve i sponzore",
+        "files": "Najbolje: AI/PDF/EPS (vektor). Za full colour može i PNG visoke rezolucije.",
+        "pros": [
+          "Savršeno za imena i brojeve",
+          "Čist i jasan izgled",
+          "Isplativo"
+        ],
+        "cons": [
+          "Trajnost: može pucati/oguliti se nakon puno pranja bez pravilne njege",
+          "Sitni detalji su teži u jednobojnom vinylu"
+        ]
+      },
+      "dtf": {
+        "p1": "DTF je tisak gdje se dizajn ispisuje na film i potom termo-preša na artikl. Odličan je za veće, kompleksne i višebojne dizajne uz premium izgled.",
+        "p2": "Možemo tiskati većinu formata. Rezultat je identičan kvaliteti datoteke — ako je logo pikseliziran, i tisak će biti pikseliziran. Vektor je najbolji, ali PNG/JPG visoke rezolucije također radi odlično.",
+        "price": "Cijena varira ovisno o veličini i boji artikla • Najbolje za višebojne i kompleksne logotipe",
+        "files": "Najbolje: vektor (AI/PDF/EPS). Također: PNG/JPG visoke rezolucije.",
+        "pros": [
+          "Vrlo kvalitetan završetak za kompleksne dizajne",
+          "Odlično za velike višebojne logotipe",
+          "Ne traži obavezno vektor (ali pomaže)"
+        ],
+        "cons": [
+          "Cijena varira po veličini i boji artikla",
+          "Pozicije personalizacije mogu biti ograničene na nekim artiklima"
+        ]
+      }
+    },
+    "galleryTitle": "Galerija / Mockups",
+    "faqBlock": {
+      "title": "Kratko i jasno",
+      "text": "Ako ti nešto nije jasno — pošalji logo i reci gdje ide (prsa, rukav, leđa). Mi predložimo najbolju metodu."
+    },
+    "faq": [
+      {
+        "q": "Treba li mi vektorski file?",
+        "a": "Za vinyl je najbolji vektor. Za DTF često je dovoljan PNG/JPG visoke rezolucije. Za vez mi radimo digitizaciju u .DST."
+      },
+      {
+        "q": "Dobijem li preview prije izrade?",
+        "a": "Da. Ako je logo prvi put u pripremi, šaljemo mockup (ili “run-off” za vez) na potvrdu prije izrade."
+      },
+      {
+        "q": "Kako prati i održavati artikle?",
+        "a": "Peri naopako na nižim temperaturama, izbjegavaj agresivno sušenje i ne peglaj direktno preko tiska."
+      }
+    ],
+    "quoteBlock": {
+      "kicker": "Zatraži ponudu",
+      "title": "Spreman za personalizaciju?",
+      "text": "Pošalji logo i upute (pozicije, veličine, količine). Predložit ćemo najbolju metodu i poslati mockup na odobrenje."
+    },
+    "whatToSend": {
+      "title": "Što poslati?",
+      "items": [
+        "Logo (AI/PDF/EPS ili PNG/JPG hi-res)",
+        "Pozicija (prsa/rukav/leđa) + veličina",
+        "Količina i rok",
+        "Boja artikla i boja tiska/veza"
+      ]
+    }
+  }
+}
